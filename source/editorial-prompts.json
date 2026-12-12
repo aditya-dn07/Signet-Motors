@@ -1,0 +1,30 @@
+{
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "name": "hero",
+      "path": "C:\\Users\\Aditya\\.codex\\generated_images\\01a26841-3bae-7b20-a9de-06ec2981c367\\exec-be5226c8-5a9c-4112-9360-a98c9d1ea720.png",
+      "prompt": "Use case: compositing. Asset type: wide 16:9 photographic background for the HERO section of the supplied website reference, NOT a screenshot or UI. Image 1 is the page design reference; use only its hero photograph's composition and lighting. Image 2 is the actual black Lexus LS and actual Signet Motors dealership; preserve that car's exact body, grille, wheels, colour and dealership identity. Produce an editorial automotive photograph of this black Lexus LS in front three-quarter view outside that same green Signet Motors building. Warm early evening sunlight, blue sky, realistic asphalt, polished black paint. Compose the whole car on the RIGHT 65% with its nose facing right and slightly toward camera, dealership sign behind it. LEFT 35% is quiet sunlit cream-toned environment and soft out-of-focus foliage for dark website headline placement, not a white gradient painted over the car. The car must remain richly contrasted and unwashed. No website text, no UI, no buttons, no added slogans, no badges, no watermark. Keep existing physical storefront sign reading SIGNET MOTORS. Wide landscape photo."
+    },
+    {
+      "name": "about",
+      "path": "C:\\Users\\Aditya\\.codex\\generated_images\\01a26841-3bae-7b20-a9de-06ec2981c367\\exec-d8b2fee7-7b8a-480c-8a5e-c946f8e55ec1.png",
+      "prompt": "Use case: compositing. Asset type: square editorial dealership photograph, not UI. Image 1 provides the exact website reference; match the About section's photograph of a diagonal row of Japanese imports at golden hour. Images 2 and 3 are actual Signet Motors cars and dealership. Show a realistic row of these black Lexus LS and silver Lexus RX models plus white Japanese imports parked nose forward along the actual green Signet Motors storefront, receding from foreground LEFT to background RIGHT. Warm Auckland late afternoon sun and natural cloudy sky, leafy trees. Large foreground black Lexus car nose bottom-left, green SIGNET MOTORS building upper-left. Premium but realistic colour grading, square composition. No laurels, no numbers, no UI, no added text, no watermark. Preserve the real dealership identity and models."
+    },
+    {
+      "name": "finance",
+      "path": "C:\\Users\\Aditya\\.codex\\generated_images\\01a26841-3bae-7b20-a9de-06ec2981c367\\exec-fe7587ba-b41c-47e5-b0b8-a1aad8839ecd.png",
+      "prompt": "Use case: compositing. Asset type: landscape automotive photo for a finance section, not a website screenshot. Image 1 is the design reference; match the lower left finance photograph of a white luxury people mover with mountain scenery. Image 2 is the actual white Toyota Alphard/Vellfire supplied car: preserve its exact boxy body, front grille, white paint, tinted windows, chrome and black wheels. Place that same white vehicle on a scenic New Zealand roadside at golden hour, front three-quarter view, nose facing RIGHT, entire car visible, realistic sunlit hills behind, evening sky. Car fills lower 70% of image. Upper 30% a restrained forest-green atmospheric environment so white page text can sit above it. This is photographic editorial artwork only. No text, no labels, no UI, no watermark. Wide 3:2 landscape."
+    },
+    {
+      "name": "contact",
+      "path": "C:\\Users\\Aditya\\.codex\\generated_images\\01a26841-3bae-7b20-a9de-06ec2981c367\\exec-bea2e3a5-5290-41bc-b492-ae48c0c98443.png",
+      "prompt": "Use case: compositing. Asset type: wide photographic background for contact and FAQ, not a website screenshot. Image 1 is the design reference; match the contact section photograph of a black Lexus rear corner, red tail light, soft green New Zealand landscape. Image 2 establishes the exact black Lexus LS model, colour and finish. Create a realistic close-up rear three-quarter view of a black Lexus LS of this same generation, with its distinctive red rear light and glossy black paint, positioned centrally to the RIGHT at x60%. Wider background is softly defocused forest green New Zealand roadside with golden hour hills. Leave LEFT 35% quiet deep evergreen for white page text and RIGHT 25% soft, uncluttered green, which will be covered by a white form. Rich photographic detail, elegant natural light. No text, no logo added, no UI, no watermark. Wide 16:9 landscape."
+    },
+    {
+      "name": "landscape",
+      "path": "C:\\Users\\Aditya\\.codex\\generated_images\\01a26841-3bae-7b20-a9de-06ec2981c367\\exec-479e65f2-cc99-4812-92dd-e244b6120367.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: very wide understated website scenic background matching the FAQ section of the supplied design reference. Use the reference only for its New Zealand rolling-hill landscape, not the UI. Soft sunlit green and gold New Zealand hills and distant mountains, warm pale cream sky occupying upper 60%, detailed low rolling hills along bottom 40%, small trees lower-left. Calm natural early morning photograph. Wide 3:1 composition, no cars, no buildings, no text, no numbers, no UI, no watermark. Designed to sit behind black text on the cream sky."
+    }
+  ]
+}

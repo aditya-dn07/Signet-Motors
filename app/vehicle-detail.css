@@ -1,0 +1,228 @@
+/* Permanent model detail pages: photography, finance and enquiry in one document. */
+.vehicle-page { background:#faf8f3; }
+.vehicle-page section[id] { scroll-margin-top:85px; }
+.vehicle-product-hero { padding-block:26px 45px; }
+.vehicle-product-hero .breadcrumbs { margin-bottom:35px; flex-wrap:wrap; row-gap:8px; }
+.vehicle-product-spread { display:grid; grid-template-columns:1.4fr 1fr; gap:55px; align-items:center; }
+.vehicle-product-media { min-width:0; }
+.vehicle-product-photo { position:relative; height:540px; overflow:hidden; border-radius:5px 65px 5px 5px; }
+.vehicle-product-photo > img { object-fit:cover; object-position:47% center; }
+.vehicle-product-photo:after { content:""; position:absolute; inset:67% 0 0; background:linear-gradient(transparent,#173c27b3); }
+.vehicle-photo-caption { position:absolute; left:28px; bottom:25px; z-index:1; color:#fffdf3; font:italic 31px/1 var(--display); }
+.vehicle-photo-caption small { display:block; font:10px var(--body); letter-spacing:1px; margin-top:9px; }
+.vehicle-photo-footnote { display:flex; justify-content:space-between; gap:20px; border-bottom:1px solid #cbd8bf; padding-block:17px; color:#4b6c3e; font-size:10px; letter-spacing:1px; text-transform:uppercase; }
+.vehicle-product-summary { min-width:0; padding-block:15px; }
+.vehicle-product-summary .eyebrow { margin-bottom:21px; }
+.vehicle-product-summary .eyebrow-detail { font-size:19px; }
+.vehicle-product-summary h1 { font-size:clamp(64px,6.1vw,88px); line-height:.98; letter-spacing:-2.5px; }
+.vehicle-product-summary h1 > span { display:block; font:italic 400 34px/1.1 var(--display); color:#3d6d30; letter-spacing:-.4px; margin-bottom:5px; }
+.vehicle-product-reference { display:flex; gap:12px; align-items:center; margin-top:17px; font-size:11px; color:#69785e; }
+.vehicle-product-reference strong { font-size:12px; font-weight:600; color:#9d4815; }
+.vehicle-product-description { font-size:17px; line-height:1.7; color:#526448; margin-top:23px; max-width:440px; }
+.vehicle-product-specs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:15px; margin-block:26px; padding-block:19px; border-block:1px solid #d3dec8; }
+.vehicle-product-specs dt { font-size:10px; color:#637a53; }
+.vehicle-product-specs dd { display:flex; align-items:center; gap:5px; margin:6px 0 0; color:#355d2c; font-size:14px; }
+.vehicle-product-specs svg { width:16px; height:16px; }
+.vehicle-product-actions { display:flex; flex-direction:column; align-items:stretch; gap:11px; }
+.vehicle-product-actions .button { border-radius:6px; min-height:47px; font-size:14px; }
+.vehicle-product-phone { display:flex; gap:9px; align-items:center; width:fit-content; margin-top:20px; color:#477039; font-size:13px; }
+.vehicle-product-phone svg { width:16px; height:16px; }
+.vehicle-page-navigation { position:sticky; top:0; z-index:12; background:#faf8f3f7; border-block:1px solid #ccd7c1; backdrop-filter:blur(10px); }
+.vehicle-page-navigation > .container { display:flex; align-items:center; gap:42px; min-height:64px; }
+.vehicle-page-navigation a { padding-block:20px; color:#4e7040; font-size:13px; }
+.vehicle-page-navigation a:last-child { margin-left:auto; color:#a74b13; }
+.vehicle-page-navigation a:hover { color:#a74b13; text-decoration:underline; text-underline-offset:7px; }
+.vehicle-ownership { padding-block:60px; }
+.vehicle-ownership > .container { display:grid; grid-template-columns:1fr 1fr; gap:90px; align-items:center; }
+.vehicle-ownership-copy h2 { font-size:43px; letter-spacing:-1px; }
+.vehicle-ownership-copy > p:not(.eyebrow) { color:#58694f; font-size:16px; line-height:1.7; margin-top:22px; max-width:530px; }
+.vehicle-ownership-copy > .inner-text-link { margin-top:22px; }
+.vehicle-ownership-points { display:grid; grid-template-columns:1fr; }
+.vehicle-ownership-points > div { display:flex; align-items:center; gap:20px; padding-block:20px; border-bottom:1px solid #d6e0cc; color:#386b2c; }
+.vehicle-ownership-points > div:first-child { border-top:1px solid #d6e0cc; }
+.vehicle-ownership-points svg { width:30px; height:30px; }
+.vehicle-ownership-points strong { font:italic 34px/1 var(--display); }
+.vehicle-ownership-points span { font-size:15px; }
+.vehicle-finance-section { padding-block:65px; background:#edf2e3; border-block:1px solid #d3dfc7; }
+.vehicle-finance-section > .container { display:grid; grid-template-columns:.85fr 1.15fr; gap:80px; align-items:center; }
+.vehicle-finance-intro h2 { font-size:52px; line-height:1; }
+.vehicle-finance-intro h2 em { font-weight:400; color:#3c6c31; }
+.vehicle-finance-intro > p:not(.eyebrow) { color:#566d48; font-size:15px; line-height:1.6; margin-top:24px; }
+.vehicle-finance-identity { display:flex; align-items:center; gap:22px; margin-top:30px; padding-top:25px; border-top:1px solid #becfaf; }
+.vehicle-finance-identity > img { width:155px; height:120px; object-fit:cover; border-radius:5px 25px 5px 5px; }
+.vehicle-finance-identity > div { min-width:0; }
+.vehicle-finance-identity span { display:block; font-size:8px; letter-spacing:1.4px; color:#5b7650; }
+.vehicle-finance-identity h3 { font:700 27px/1.1 var(--display); margin-top:10px; }
+.vehicle-finance-identity p { color:#5b724e; font-size:12px; margin-top:9px; }
+.vehicle-finance-intro > .inner-text-link { margin-top:22px; font-size:13px; }
+.vehicle-finance-section .finance-calculator { border:1px solid #cfdec1; border-radius:14px; box-shadow:0 12px 35px #2642240b; padding:29px; }
+.vehicle-finance-section .repayment-row output { font-size:43px; }
+.vehicle-finance-section .total-summary output { font-size:23px; }
+.vehicle-finance-section .calculator-options { grid-template-columns:1fr; gap:18px; }
+.vehicle-finance-section .calculator-cta { flex-wrap:wrap; gap:15px; }
+.vehicle-finance-section .calculator-cta > .button { font-size:14px; }
+.vehicle-enquiry-section { padding-block:75px; }
+.vehicle-enquiry-section > .container { display:grid; grid-template-columns:.9fr 1.1fr; gap:80px; align-items:start; }
+.vehicle-enquiry-intro { padding-top:18px; }
+.vehicle-enquiry-intro h2 { font-size:50px; }
+.vehicle-enquiry-intro h2 em { font-weight:400; color:#3b6a2f; }
+.vehicle-enquiry-intro > p:not(.eyebrow) { max-width:420px; margin-top:25px; color:#53684a; font-size:16px; line-height:1.7; }
+.vehicle-enquiry-contact { margin-top:32px; padding-top:24px; border-top:1px solid #d0dec3; }
+.vehicle-enquiry-contact a { display:flex; gap:12px; align-items:start; width:fit-content; margin-block:17px; color:#3d6830; font-size:14px; }
+.vehicle-enquiry-contact a:hover { text-decoration:underline; text-underline-offset:4px; }
+.vehicle-enquiry-contact svg { width:19px; height:19px; }
+.vehicle-enquiry-form { background:#fffdf8; border:1px solid #d4dfc8; padding:32px; border-radius:10px 10px 35px 10px; box-shadow:0 15px 40px #23412709; min-width:0; }
+.vehicle-form-heading { padding-bottom:24px; border-bottom:1px solid #dce4d1; margin-bottom:24px; }
+.vehicle-form-heading > span { font-size:9px; letter-spacing:1.6px; color:#a34a12; }
+.vehicle-form-heading h3 { font:700 31px/1.1 var(--display); margin-top:10px; }
+.vehicle-form-fields { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.vehicle-enquiry-form label:not(.vehicle-enquiry-consent) { display:flex; flex-direction:column; gap:8px; font-size:12px; color:#48643c; min-width:0; }
+.vehicle-enquiry-form > label:not(.vehicle-enquiry-consent) { margin-top:18px; }
+.vehicle-enquiry-form input:not([type=checkbox]),.vehicle-enquiry-form select,.vehicle-enquiry-form textarea { width:100%; min-width:0; padding:10px 12px; border:1px solid #c7d4b9; border-radius:5px; background:#fcfcf6; color:#263d22; font-size:14px; }
+.vehicle-enquiry-form input[readonly] { background:#edf2e4; }
+.vehicle-enquiry-form textarea { min-height:100px; resize:vertical; }
+.vehicle-enquiry-consent { display:flex; align-items:start; gap:11px; margin-top:20px; color:#5d7051; font-size:12px; line-height:1.6; }
+.vehicle-enquiry-consent > input { flex-shrink:0; width:17px; height:17px; margin-top:2px; accent-color:#33732d; }
+.vehicle-enquiry-consent a { text-decoration:underline; text-underline-offset:3px; }
+.vehicle-enquiry-form > .button { margin-top:23px; font-size:14px; }
+.vehicle-email-note { color:#637857; font-size:11px; line-height:1.6; margin-top:14px; }
+.vehicle-email-status:empty { display:none; }
+.vehicle-email-status { font-size:13px; line-height:1.6; color:#3e6131; border-left:2px solid #6d9453; background:#edf3e3; padding:15px; margin-top:18px; }
+.vehicle-more-models { padding-block:60px 75px; background:#f0f3e8; border-top:1px solid #d5dfc9; }
+.vehicle-more-models header { display:flex; align-items:end; justify-content:space-between; gap:30px; margin-bottom:30px; }
+.vehicle-more-models h2 { font-size:46px; }
+.vehicle-more-models header > a { font-size:13px; }
+.vehicle-related-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; }
+.vehicle-related-model { display:block; min-width:0; }
+.vehicle-related-model > div { position:relative; aspect-ratio:1.5; overflow:hidden; border-radius:5px 30px 5px 5px; }
+.vehicle-related-model img { object-fit:cover; transition:transform .4s; }
+.vehicle-related-model:hover img { transform:scale(1.035); }
+.vehicle-related-model > span { display:block; margin-top:20px; color:#a34b14; font-size:9px; letter-spacing:1.2px; text-transform:uppercase; }
+.vehicle-related-model h3 { font:700 30px/1.1 var(--display); margin-top:8px; }
+.vehicle-related-model > p { display:inline-block; margin-top:14px; color:#376b2b; font-size:12px; padding-bottom:3px; border-bottom:1px solid #adbf9d; }
+@media(max-width:1150px) {
+  .vehicle-product-spread { gap:35px; grid-template-columns:1.2fr 1fr; }
+  .vehicle-product-photo { height:500px; }
+  .vehicle-product-description { font-size:16px; }
+  .vehicle-finance-section > .container,.vehicle-enquiry-section > .container,.vehicle-ownership > .container { gap:45px; }
+  .vehicle-finance-intro h2,.vehicle-enquiry-intro h2 { font-size:44px; }
+  .vehicle-finance-identity { gap:17px; }
+  .vehicle-finance-identity > img { width:120px; height:105px; }
+  .vehicle-finance-identity h3 { font-size:24px; }
+  .vehicle-finance-section .finance-calculator { padding:23px; }
+  .vehicle-finance-section .repayment-row output { font-size:37px; }
+  .vehicle-finance-section .total-summary output { font-size:20px; }
+  .vehicle-finance-section .calculator-summary { flex-direction:column; gap:16px; }
+  .vehicle-finance-section .total-summary { text-align:left; }
+  .vehicle-enquiry-form { padding:25px; }
+}
+@media(max-width:950px) {
+  .vehicle-product-spread { grid-template-columns:1fr; gap:28px; }
+  .vehicle-product-photo { height:auto; aspect-ratio:1.55; }
+  .vehicle-product-summary { display:grid; grid-template-columns:1fr 1fr; gap:0 35px; align-items:start; }
+  .vehicle-product-summary .eyebrow { grid-column:1; }
+  .vehicle-product-summary h1 { grid-column:1; grid-row:2; font-size:76px; }
+  .vehicle-product-reference { grid-column:1; grid-row:3; }
+  .vehicle-product-description { grid-column:2; grid-row:1 / span 3; margin-top:0; align-self:center; }
+  .vehicle-product-specs { grid-column:1 / -1; margin-top:25px; }
+  .vehicle-product-actions { grid-column:1 / -1; flex-direction:row; }
+  .vehicle-product-actions > .button { flex:1; }
+  .vehicle-product-phone { grid-column:1 / -1; }
+  .vehicle-finance-section > .container { grid-template-columns:1fr; gap:30px; }
+  .vehicle-finance-intro { display:grid; grid-template-columns:1fr 1fr; gap:0 35px; align-items:start; }
+  .vehicle-finance-intro > .eyebrow { grid-column:1; }
+  .vehicle-finance-intro h2 { grid-column:1; font-size:44px; }
+  .vehicle-finance-intro > p:not(.eyebrow) { grid-column:1; margin-top:20px; }
+  .vehicle-finance-identity { grid-column:2; grid-row:1 / span 3; margin-top:0; padding-top:18px; align-self:center; }
+  .vehicle-finance-intro > .inner-text-link { grid-column:2; margin-top:5px; }
+  .vehicle-finance-section .calculator-summary { flex-direction:row; }
+  .vehicle-finance-section .calculator-options { grid-template-columns:1fr 1fr; }
+  .vehicle-finance-section .finance-calculator { padding:28px; }
+  .vehicle-enquiry-section > .container { grid-template-columns:1fr; gap:30px; }
+  .vehicle-enquiry-intro { padding-top:0; }
+  .vehicle-enquiry-contact { display:flex; flex-wrap:wrap; gap:0 28px; }
+}
+@media(max-width:760px) {
+  .vehicle-product-hero { padding-block:18px 30px; }
+  .vehicle-product-hero .breadcrumbs { margin-bottom:25px; font-size:10px; }
+  .vehicle-product-photo { aspect-ratio:1.3; border-top-right-radius:40px; }
+  .vehicle-photo-caption { font-size:25px; left:20px; bottom:20px; }
+  .vehicle-photo-caption small { font-size:9px; }
+  .vehicle-photo-footnote { font-size:9px; padding-block:14px; }
+  .vehicle-product-spread { gap:19px; }
+  .vehicle-product-summary { display:block; padding-top:5px; }
+  .vehicle-product-summary .eyebrow { margin-bottom:18px; }
+  .vehicle-product-summary .eyebrow-detail { font-size:18px; }
+  .vehicle-product-summary h1 { font-size:65px; letter-spacing:-1.8px; }
+  .vehicle-product-summary h1 > span { font-size:29px; }
+  .vehicle-product-description { font-size:16px; margin-top:21px; }
+  .vehicle-product-specs { gap:15px; padding-block:17px; margin-block:23px; }
+  .vehicle-product-actions { flex-direction:column; }
+  .vehicle-product-actions > .button { font-size:13px; }
+  .vehicle-page-navigation > .container { min-height:57px; gap:20px; }
+  .vehicle-page-navigation a { font-size:11px; padding-block:18px; white-space:nowrap; }
+  .vehicle-page-navigation a:last-child { display:none; }
+  .vehicle-ownership { padding-block:42px; }
+  .vehicle-ownership > .container { grid-template-columns:1fr; gap:28px; }
+  .vehicle-ownership-copy h2 { font-size:35px; }
+  .vehicle-ownership-copy > p:not(.eyebrow) { font-size:15px; margin-top:18px; }
+  .vehicle-ownership-points > div { padding-block:16px; }
+  .vehicle-ownership-points svg { width:25px; height:25px; }
+  .vehicle-ownership-points strong { font-size:29px; }
+  .vehicle-ownership-points span { font-size:14px; }
+  .vehicle-finance-section { padding-block:43px; }
+  .vehicle-finance-intro { display:block; }
+  .vehicle-finance-intro h2 { font-size:40px; }
+  .vehicle-finance-intro > p:not(.eyebrow) { font-size:14px; margin-top:20px; }
+  .vehicle-finance-identity { margin-top:23px; padding-top:21px; gap:20px; }
+  .vehicle-finance-identity > img { width:125px; height:95px; }
+  .vehicle-finance-identity h3 { font-size:25px; }
+  .vehicle-finance-intro > .inner-text-link { margin-top:18px; font-size:12px; }
+  .vehicle-finance-section .finance-calculator { padding:22px; }
+  .vehicle-finance-section .calculator-summary { flex-direction:column; }
+  .vehicle-finance-section .total-summary { flex-direction:row; align-items:center; gap:20px; }
+  .vehicle-finance-section .calculator-options { grid-template-columns:1fr; }
+  .vehicle-finance-section .repayment-row output { font-size:40px; }
+  .vehicle-finance-section .total-summary output { font-size:21px; }
+  .vehicle-finance-section .calculator-cta .button { font-size:13px; }
+  .vehicle-enquiry-section { padding-block:45px; }
+  .vehicle-enquiry-intro h2 { font-size:39px; }
+  .vehicle-enquiry-intro > p:not(.eyebrow) { font-size:15px; margin-top:20px; }
+  .vehicle-enquiry-contact { display:block; margin-top:25px; padding-top:16px; }
+  .vehicle-enquiry-contact a { font-size:13px; }
+  .vehicle-enquiry-form { padding:24px; }
+  .vehicle-form-heading h3 { font-size:29px; }
+  .vehicle-form-fields { gap:16px; }
+  .vehicle-enquiry-form label:not(.vehicle-enquiry-consent) { font-size:11px; }
+  .vehicle-enquiry-form input:not([type=checkbox]),.vehicle-enquiry-form select,.vehicle-enquiry-form textarea { font-size:13px; padding:10px; }
+  .vehicle-enquiry-consent { font-size:11px; }
+  .vehicle-more-models { padding-block:42px; }
+  .vehicle-more-models header { flex-direction:column; align-items:start; gap:15px; }
+  .vehicle-more-models h2 { font-size:37px; }
+  .vehicle-related-grid { grid-template-columns:1fr 1fr; gap:28px 20px; }
+  .vehicle-related-model h3 { font-size:25px; }
+  .vehicle-related-model > span { font-size:8px; }
+}
+@media(max-width:600px) {
+  .vehicle-form-fields { grid-template-columns:1fr; }
+  .vehicle-related-grid { grid-template-columns:1fr; gap:30px; }
+  .vehicle-related-model > div { aspect-ratio:1.5; }
+  .vehicle-related-model h3 { font-size:31px; }
+}
+@media(max-width:360px) {
+  .vehicle-product-summary h1 { font-size:57px; }
+  .vehicle-product-specs { gap:10px; }
+  .vehicle-product-specs dd { font-size:13px; }
+  .vehicle-page-navigation > .container { gap:15px; }
+  .vehicle-page-navigation a { font-size:10px; }
+  .vehicle-finance-intro h2,.vehicle-enquiry-intro h2 { font-size:35px; }
+  .vehicle-finance-identity { gap:15px; }
+  .vehicle-finance-identity > img { width:105px; height:90px; }
+  .vehicle-finance-identity h3 { font-size:23px; }
+  .vehicle-finance-section .finance-calculator { padding:19px; }
+  .vehicle-enquiry-form { padding:20px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .vehicle-related-model img { transition:none; }
+  .vehicle-related-model:hover img { transform:none; }
+}

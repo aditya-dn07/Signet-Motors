@@ -1,0 +1,398 @@
+Almost Every single vehicle picture needs to be replaced. Created another doc in google drive where we will put new pictures page by page to add.
+Landing page:
+
+Section 1
+JAPANESE USED CARS - REMOVE
+Quality Japanese Used Cars For Sale in Auckland – remove change to Home of Quality Cars
+
+Explore quality Japanese used - remove cars from Signet Motors, with transparent auction information, finance options, and buyer support across New Zealand.
+
+Section 2 
+About Signet
+Move this section down and put 
+Browse current stock on Trade Me
+Instead
+In Browse current stock on Trade Me – rename to Featured Vehicles
+
+Explore a few of - remove our current Japanese imports selection, with more Toyota, Lexus and other quality vehicles available. through Trade Me - remove.
+
+In each car section we will add the picture, will put comments on it when confirm which pictures
+It should come like a list with 3-4 cars in one row
+
+Option A
+A list with 3-4 car in a row
+Ref 1 - 
+Ref 2 -
+
+Each car visual should look like this, with the logo at the bottom, but without the “save $1000” and without the price, the description for each one is below, at the bottom there should be a highlighted button with the links, also below, saying Browse our “insert vehicle name” stock:
+
+HYBRID SUV
+Toyota C-HR 
+Toyota CH-R links to https://www.trademe.co.nz/a/motors/cars/toyota/c-hr/search?search_string=signet&sort_order=motorspriceasc
+https://drive.google.com/file/d/1MR3wPTi5w0q5K90JlVRho9hTHli0w-sr/view?usp=drive_link
+Compact hybrid SUV with coupe-inspired styling, sporty performance and modern technology. Stylish, practical and built to stand out. 
+Sport Economy
+Lexus IS 
+https://www.trademe.co.nz/a/motors/cars/lexus/is-300h/search?search_string=signet&sort_order=motorspriceasc
+https://drive.google.com/file/d/18RWHgpzsFDYT5LM2WeQg2XLdHTZworZM/view?usp=drive_link
+Luxury hybrid sports sedan with bold styling, impressive fuel economy and premium features. 
+Executive Luxury
+Toyota Alphard
+https://www.trademe.co.nz/a/motors/cars/toyota/search?search_string=signet%20vellfire&sort_order=motorspriceasc
+https://drive.google.com/file/d/1emR17SoXTFQ0z58ey2QjjIv0vzrzRU0F/view?usp=drive_link
+MPV with spacious seating, premium features and exceptional passenger comfort. 
+Family Vehicle
+Toyota Estima 
+https://www.trademe.co.nz/a/motors/dealer/signet-motors?category=334&search_string=estima&sort_order=motorspriceasc
+https://drive.google.com/file/d/16Gp-cD4dbaAiQzz8TDqHOS_KDv9kRMP0/view?usp=drive_link
+Spacious family car, with a minimal impact on your fuel bill and environmental footprint. 
+
+Luxury SUV
+Lexus RX 
+https://www.trademe.co.nz/a/motors/cars/lexus/rx-450h/search?search_string=signet&sort_order=motorspricedesc
+https://drive.google.com/file/d/1c1V2Ers4dPK4mq6DFpB7S1Z5agUG8gkr/view?usp=drive_link
+Luxury SUV with premium features, spacious interior and powerful performance. 
+
+Smart Economy
+Toyota Aqua 2656
+https://www.trademe.co.nz/a/motors/cars/toyota/aqua/search?search_string=signet&sort_order=motorspriceasc
+https://drive.google.com/file/d/1DsPMq2HxcXl__9aMOtNsEm9KlyhLq5Qx/view?usp=drive_link
+Hybrid Hatchback with excellent fuel economy, compact design and affordable running costs. 
+Eco Performance
+Toyota Prius 2496
+https://www.trademe.co.nz/a/motors/cars/toyota/prius/search?search_string=signet%20prius&sort_order=motorspriceasc
+https://drive.google.com/file/d/1ZgfZLnm6AEkeWLvJ5Xm9dEmV6f0_cONz/view?usp=drive_link
+Hybrid with excellent fuel economy, modern features and a comfortable, practical interior. 
+Compact Utility
+Toyota Spade 2379
+https://www.trademe.co.nz/a/motors/cars/toyota/spade/search?search_string=signet&sort_order=motorspriceasc
+https://drive.google.com/file/d/1GNE_PTT1OsksRatRPN2x3v4gupZCzsW_/view?usp=drive_link
+Compact Hatchback with sliding rear doors, spacious interior and easy access. 
+
+Premium SUV
+Toyota Harrier 2766
+https://www.trademe.co.nz/a/motors/cars/toyota/search?search_string=signet%20harrier&sort_order=motorspriceasc
+https://drive.google.com/file/d/1OVvEFuaRTZI9SgFhOl3SErT9ACfudD2P/view?usp=drive_link
+Hybrid SUV, reliable, spacious and economical with practical features for everyday driving. 
+
+Urban Prestige
+Lexus NX 2428
+https://www.trademe.co.nz/a/motors/cars/lexus/nx-300h/search?search_string=signet&sort_order=motorspriceasc
+https://drive.google.com/file/d/18rjxRtBlwHF9AAkkcuR19n6p0hAo_ZUR/view?usp=drive_link
+Luxury SUV with hybrid efficiency, spacious interior and advanced safety features. 
+
+Compact Luxury
+Lexus CT 2655
+https://www.trademe.co.nz/a/motors/cars/lexus/search?search_string=signet%20ct200h
+https://drive.google.com/file/d/1Po9B0iFvTIDXNtCmPBeM5H9OeGBkjbmX/view?usp=drive_link
+Hybrid Hatchback, affordable luxury with excellent fuel economy and everyday practicality. 
+Street Performance
+Lexus GS/IS 350 2756
+https://www.trademe.co.nz/a/motors/cars/lexus/search?search_string=signet&sort_order=motorspriceasc&body_style=sedan&fuel_type=petrol
+https://drive.google.com/file/d/1vcygVX2cjoEVKWcPXsPVgE5iv-GLHtya/view?usp=drive_link
+Sports Sedan, powerful V6 performance, sporty styling and premium features. 
+Flagship Prestige
+Lexus LS 2488
+https://www.trademe.co.nz/a/motors/cars/lexus/search?search_string=signet%20ls&sort_order=motorspriceasc
+https://drive.google.com/file/d/1CJXqWmkcGqaRHvYltNQJUSayoR93jWpm/view?usp=drive_link
+Luxury Sedan, flagship comfort, premium features and powerful performance. 
+
+
+
+Option B
+Separate page with the current stock and filters / finance calculator added to every single car
+
+https://www.ajmotors.co.nz/vehicles  Stock page
+https://www.ajmotors.co.nz/vehicle/2019-Lexus-UX250h/36106 Car example
+
+
+
+Section 3 About signet
+Signet Motors helps New Zealand drivers find quality vehicles without the usual used-car stress. We focus on reliable Japanese imports, including Toyota and Lexus models, - remove with transparent auction information and practical support from first search through to after-sales care.
+100-day standard used-car warranty – replace Dealership Warranty
+
+Section 4 - Why buyers choose Signet Motors
+Signet Motors focuses on quality, transparency, competitive pricing and practical support. – remove
+
+Competitive direct-import
+Support after you buy
+Eligible used cars include a 100-day standard warranty – All cars at Signet Motors come with Dealership warranty, service, registration, WOF, grooming and mechanical checks.
+
+Remove section “Browse our stock”
+
+Section 5 - Apply for finance online
+All good swap picture with https://drive.google.com/file/d/1emR17SoXTFQ0z58ey2QjjIv0vzrzRU0F/view?usp=drive_link
+
+Section 6 - Buying Your Next Car Is Simple
+All good
+Section 7 – 
+Buying from outside Auckland?
+Remove section
+Section 9 – FAQs
+Q1 – 
+Our live stock is best viewed on Trade Me. You can search by budget, make, model and features, then book a viewing for the vehicle you want.
+For Auckland used-car shoppers, Trade Me is usually the fastest way to see our current stock. – replace
+Our vehicles are best viewed on Trade Me. You can filter by budget, make, model and features, then book a viewing for the vehicle to ensure it is ready for you at our main site.
+
+Section 10 – Start your search
+Find the right Japanese used car with Signet Motors
+Ready to find a quality Japanese import? Start with our live Trade Me stock, book a viewing for the car you want, or contact our team for practical help.
+Replace with
+Find the right Japanese car with Signet Motors
+Ready to find a quality Japanese import? Start by browsing our stock, book a viewing, or contact our team.
+
+Section 11 - Visit or contact Signet Motors – replace Your new car with Signet Motors
+Looking for used cars for sale Auckland? Visit Signet Motors in Glen Eden to view available vehicles, arrange a test drive, discuss finance or ask about buying from outside Auckland.
+For Auckland and NZ-wide buyers, Signet Motors offers a practical way to move from online research to a booked viewing, finance application or delivery discussion. - replace
+Looking for a reliable car? Visit Signet Motors in Glen Eden to view available vehicles, arrange for a test drive, discuss finance options or ask about delivery.
+
+
+Page 1 – Finance
+Section 1 - Apply for Used Car Finance in Auckland
+ 
+Start your finance application online and let the - remove Signet Motors team help you take the next step towards your next quality Japanese import.
+Replace picture with https://drive.google.com/file/d/1CJXqWmkcGqaRHvYltNQJUSayoR93jWpm/view?usp=drive_link
+
+Section 2 - Flexible Car Finance
+At Signet Motors, we recognise that buying a vehicle is an important financial commitment. That's why we offer convenient, onsite vehicle finance services, making the application process as straightforward and stress-free as possible.
+Our finance team works with established lending providers to help identify finance solutions that may suit your individual circumstances, financial position and budget. We aim to make the process easier by connecting you with lenders whose lending requirements may align with your needs. All finance applications are subject to the relevant lender's approval and lending criteria.
+Calculate Your Finance Options
+
+Below, insert the calculator, like in the example on the picture:
+
+Keep Vehicle cost 15,000 by default, remove “price my trade in” link. Instead of † sign put *, below write
+*Please note that advertised repayment examples in the calculator are based on standard UDC terms with an example annual interest rate of 11.95%. Actual interest rate may vary. Includes an establishment fee of $520 and PPSR of $10.35. Not a finance offer, example only. Full term amount payable of $(this amount should change depending on the calculation) Terms and conditions apply. Finance is subject to lending criteria.
+Insurance Options
+We can also assist you with exploring a range of vehicle and loan insurance products. These options are designed to provide additional financial protection and peace of mind should unexpected circumstances arise.
+For further information, please refer to our Loan Application Terms and Conditions.
+
+Section 3
+
+UDC Finance
+FINANCE TERMS & CONDITIONSFinance is provided by UDC Finance Limited. Approvals are subject to responsible lending. UDC's loan eligibility criteria, fees, terms and conditions apply.
+For more information on UDC's Consumer Credit Contracts, Rates & Fees and Terms & Conditions please click here
+Section 4
+Signet Motors – Loan Application Terms & Conditions
+1. Our Finance Services
+These Terms & Conditions apply to loan application services provided by Signet Motors Ltd and any other businesses trading under the Signet Motors name ("we", "us" or "our").
+By completing and submitting our finance application form, you ("you" or "your") agree to these Terms & Conditions and our Privacy Policy.
+Signet Motors assists customers in obtaining vehicle finance through a network of established lenders. Our services include:
+Collecting your personal and financial information.
+Identifying lenders who may be suited to your finance requirements.
+Submitting finance applications on your behalf.
+Collecting and forwarding any additional information or documents requested by lenders.
+You authorise Signet Motors to act as your agent for the purpose of submitting vehicle finance applications.
+2. Finance Approval and Your Responsibilities
+Signet Motors does not guarantee finance approval or assess whether a loan is suitable or affordable for you. All lending decisions are made by the lender and are subject to its own credit, affordability and lending criteria.
+We cannot guarantee that finance will be approved. If we are unable to assist you in obtaining finance within a reasonable period, generally 2–5 working days, we may refer you to an independent finance broker. Signet Motors is not responsible for the services or conduct of that broker.
+You agree that:
+All information and documents provided by you are accurate, complete and up to date.
+You will promptly provide any additional information requested by us or the lender.
+You will notify us of any significant changes to your personal or financial circumstances during the application process.
+We are not responsible for independently verifying the accuracy or completeness of the information you provide.
+3. Consent and Authorisation
+By submitting a finance application, you authorise Signet Motors to:
+Collect, use, store and disclose your personal information in accordance with our Privacy Policy.
+Share your application details and relevant personal information with lenders for the purpose of assessing and processing your finance application.
+Obtain relevant information about you from employers, accountants, relatives, credit reporting agencies and other relevant third parties.
+Allow relevant third parties to provide requested information to Signet Motors and prospective lenders.
+Authorise lenders and credit reporting agencies to conduct credit checks and obtain relevant credit information about you.
+Permit credit reporting agencies to retain and use your information in accordance with their credit reporting services, including sharing relevant default information with their customers.
+Contact you regarding your finance application, loan approval and related services.
+4. Fees and Commission
+There is no direct charge to you for Signet Motors' loan application services.
+Signet Motors may receive a commission from a lender if you obtain finance through our assistance. We may also receive commission from insurance providers if you purchase an insurance product following a referral from us.
+By proceeding with our services, you acknowledge and consent to Signet Motors receiving these commissions.
+5. Consumer Rights and Liability
+Nothing in these Terms & Conditions is intended to exclude or limit your rights under the Consumer Guarantees Act 1993, except where permitted by law.
+Where you acquire our services in trade, you agree that the Consumer Guarantees Act 1993 does not apply to the extent legally permitted, and that such agreement is fair and reasonable.
+To the maximum extent permitted by law, our liability in connection with these services is limited to resupplying the services or, where applicable, covering direct losses. We are not liable for indirect or consequential losses, including loss of profit, income or savings.
+Both parties agree to take reasonable steps to minimise any losses arising from a breach of these Terms & Conditions.
+Our services and obligations are provided solely to you and do not extend to any other person, including family members, directors or related companies.
+6. Multiple Applicants
+Where a finance application involves more than one applicant, each applicant is jointly and individually responsible for their obligations under these Terms & Conditions.
+Each applicant authorises the other applicant(s) to provide information, documents, consents and acknowledgements, and to agree to any changes relating to the application on their behalf. Signet Motors is not required to obtain separate confirmation from every applicant.
+7. General Conditions
+These Terms & Conditions, together with our Privacy Policy and your application acknowledgements, form the entire agreement between you and Signet Motors regarding our loan application services.
+They do not replace or amend any separate vehicle sale and purchase agreement.
+You may not transfer your rights or obligations under these Terms & Conditions without our written consent. Any changes to these Terms & Conditions must be agreed to in writing by all relevant parties.
+Ending this agreement does not affect any rights or obligations that arose before its termination.
+8. Definitions
+In these Terms & Conditions:
+"You" or "Your" refers to the person or persons named in the finance application.
+"We", "Us" or "Our" refers to Signet Motors Ltd and any relevant business trading under the Signet Motors name.
+"Loss" includes any loss, damage, liability, cost or expense.
+"Including" means including without limitation.
+
+
+
+
+Section 2 - Choose Your Finance Application Approach
+
+Remove the whole section
+
+Section 3 - Finance for Quality Japanese Imports
+Remove the whole section
+
+Section 4 - Apply Before or After Choosing Your Car
+Remove the whole section
+Section 5 - Why Choose Signet Motors for Your Finance Enquiry?
+Remove the whole section
+Section 6 - 
+Find a Vehicle to Match Your Budget
+Remove the whole section
+
+Section 7 - Accurate Information Helps
+Remove the whole section
+
+At the very bottom of the page in “Opening hours”
+
+Replace “Thrusday” with “Thursday” across all pages
+
+Edit email – put signetnz2011@gmail.com
+Opening hours - put the same ones as in google
+
+Mobile version comments – the page is not visible at all!
+The pop-up window appears with Express/Full application and can’t be closed, so the whole page is not visible from Mobile phones, disable the pop-up
+Page 2 – Trades (Rename to Trade-ins)
+Section 1 
+Sell or Trade In Your Car in Auckland
+All good
+Section 2
+Get a Trade-In Valuation for Your Car
+Shop from home – remove
+Swap picture for https://drive.google.com/file/d/1c1V2Ers4dPK4mq6DFpB7S1Z5agUG8gkr/view?usp=drive_link
+
+Section 3
+Request Your Trade-In Valuation
+All good
+
+Section 5
+Why Choose Signet Motors?
+Remove whole section
+
+
+Sell Privately or Trade In?
+Remove the whole section
+Trade In Your Car Towards Your Next Vehicle
+Remove the whole section
+
+
+Trade In Car NZ: What You Need to Know
+Remove the whole section
+
+Mobile Version Comments:
+
+Any ideas to optimize REQUEST YOUR TRADE-IN VALUATION section
+
+Page 3 Resources/Delivery
+
+Section 1 -
+NZ-Wide Vehicle Delivery
+Found the right Signet Motors vehicle? Request a delivery quote and our team can help you understand transport options before you commit. – replace Finalizing the vehicle
+
+
+Section 2 - 
+Delivery from Auckland to anywhere in New Zealand
+Buying a car from outside of Auckland does not have to mean travelling to the yard – replace far.
+Signet Motors can help out-of-town - remove buyers from all over New Zealand with vehicle information, inspection options, paperwork and delivery arrangements for their chosen vehicle. Swap picture with https://drive.google.com/file/d/1OVvEFuaRTZI9SgFhOl3SErT9ACfudD2P/view?usp=drive_link
+
+Section 3- How NZ-wide delivery works
+Choose your vehicle
+Find your vehicle on Trade Me and note the stock number - remove
+
+Request a Quote
+Send us the stock number – replace vehicle details and delivery address so we can check transport options and costs.
+
+Section 4 - What to check before delivery
+
+All good
+Section 5 - At-cost delivery, quoted before you commit
+
+Delivery costs vary depending on the destination, vehicle, access requirements and carrier availability.
+That is why we request your vehicle stock number – replace Details and delivery address before providing a delivery quote. This helps you understand the expected transport cost before moving ahead.
+Signet stock # - replace Signet Vehicle details
+
+Section 6 - Support for buyers outside of Auckland
+Whether you are in Christchurch, Wellington, Hamilton or elsewhere in New Zealand, our team can help you through the remote buying process.You can ask about the vehicle, inspection options, finance, paperwork and delivery before making your purchase.
+
+Section 7 - Start with our live stock
+Remove entire section
+
+
+Mobile version comments – Why named extras, not resources?? Keep all names as extras
+
+Page 4 – Resources/pre-order
+
+Section 1
+Pre-Order Your Next Car From Japan
+
+All good replace picture with https://drive.google.com/file/d/1MR3wPTi5w0q5K90JlVRho9hTHli0w-sr/view?usp=drive_link
+
+Section 2 - Tell Us What You Want
+
+Rename to Tell us about your dream car
+
+Looking for a specific Japanese import – replace vehicle that is not currently available in our Auckland stock? Complete the form below with your requirements and our team will review what may be available to order from Japan.
+Whether you know the exact vehicle you want or have a broader idea of the type of car you need, give us as much – replace many detailS as possible.
+Section 3 - A More Targeted Way to Find Your Next Car
+Sometimes the right vehicle is not already remove - yet sitting in a dealership yard.
+A pre-order gives you the opportunity to tell us exactly what remove - get the exact vehicle you are looking for, including the make, model, year, mileage, specification and budget.
+Signet Motors has long experience with Japanese imports and understands what New Zealand buyers look for when purchasing a vehicle from Japan.
+Our team can review potential options based on vehicle quality, auction information, mileage, specification and expected costs before you decide whether to proceed.
+If you are looking for Japanese import cars in Auckland and cannot find the right vehicle in current stock, a pre-order enquiry gives you another option to consider. remove
+
+Section 4-
+How the Pre-Order Process Works
+
+All good
+
+Section 5 - Why Buy Through Signet Motors?
+Remove the whole section
+Section 6 - Details That Help Us Find the Right Vehicle
+Remove section entirely
+Section 7 - Pre-Order or Browse Current Stock?
+Remove section entirely
+
+Section 8 - Need the Car Delivered?
+Remove entirely
+
+Section 9 - Japanese Car Imports Across New Zealand
+Signet Motors helps buyers across New Zealand access quality Japanese imports from its Auckland operation - remove.
+Whether you are based in Auckland or buying from another part of New Zealand, our team can assist with vehicle information, finance discussions - remove and delivery arrangements where applicable - remove.
+If you cannot visit the Auckland yard, let us know when you submit your pre-order enquiry - remove.
+Page 5 – Resources/Contactless
+Don’t need, delete the whole page
+“buy used cars online in NZ” find a place to reuse the phrase on another page
+Page 6 – Brand Toyota – remove both Brand pages as we are doing the stock on the website.
+
+
+Page 9 – The Signet Difference/Quality Promise
+Section 1 - 
+Quality Used Cars in Auckland and Across NZ
+All good replace picture with https://drive.google.com/file/d/1OVvEFuaRTZI9SgFhOl3SErT9ACfudD2P/view?usp=drive_link
+
+Section 2 - VEHICLE QUALITY
+Condition
+Auction and inspection details, where available - remove.
+Section 3 - JAPANESE IMPORTS
+Signet Motors sources Japanese vehicles directly from auctions, with a focus on Toyota, Lexus and hybrid models. – replace and Lexus. Our stated - remove minimum standard is 4.5 Japanese auction grade.
+Where available, original- remove Auction sheets provide information about the vehicle’s recorded condition, mileage, damage and rust. This information helps buyers ask informed questions before purchasing.
+Section 4 - VEHICLE PREPARATION
+Quality involves more than selecting a suitable vehicle at the auction. Preparation, compliance and documentation also help buyers understand what they are purchasing.
+Depending on the vehicle and its eligibility, the Signet Motors package can include: - replace
+Signet Motors package includes: Mechanical and power - electrical checks
+
+Page 10 – Happy customers – remove the whole page and rename it “Blog”
+Here we will write articles for keyword collection
+
+
+
+
+Social networks integrations or “iframe” windows: 
+Facebook: https://www.facebook.com/SignetMotors/ 
+Instagram: https://www.instagram.com/signetmotors 
+TikTok: https://www.tiktok.com/@signet_motors 
+Youtube: https://www.youtube.com/@signet_motors/shorts
+
+

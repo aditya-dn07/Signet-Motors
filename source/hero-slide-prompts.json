@@ -1,0 +1,22 @@
+{
+  "tool": "built-in image_gen",
+  "purpose": "Companion editorial backgrounds matching the approved homepage hero. Original stock photographs remain in the model cards.",
+  "assets": [
+    {
+      "name": "hero-rx",
+      "reference": "public/images/20260417_141828.webp",
+      "styleReference": "public/images/editorial/hero.webp",
+      "generatedSource": "C:/Users/Aditya/.codex/generated_images/01a26841-3bae-7b20-a9de-06ec2981c367/exec-6c9a495d-af85-42e5-a07c-963eeabcd4f4.png",
+      "websiteImage": "public/images/editorial/hero-rx.webp",
+      "prompt": "Use case: compositing. Asset: wide 16:9 editorial photograph for an existing homepage hero carousel. Image 1 is the approved first hero slide: use it as the composition, dealership, lighting and camera reference. Image 2 is the vehicle identity reference. Create a companion slide identical in photographic direction to Image 1, replacing its black sedan with the silver metallic Lexus RX SUV from Image 2, preserving its exact generation, spindle grille, headlights, silver colour, F Sport trim and silver multi-spoke wheels. Match Image 1's warm Auckland golden-hour sunlight from the left, blue sky with scattered white clouds, realistic asphalt, soft sunlit foliage on the far left, and the same green Signet Motors dealership in the background. Keep the physical SIGNET MOTORS logo and original storefront text accurate; do not invent signs or change contact details. Position the entire vehicle, all wheels and bumper visible, in the RIGHT 65% of the frame, front three-quarter view, nose pointing right and slightly toward camera, similar apparent scale to Image 1. Leave the LEFT 35% as quiet naturally bright cream-toned environment for the existing black website headline. Keep the car richly contrasted, not faded. Aim for the same scene, camera perspective, focal length and colour grading as Image 1 so these slides feel like one photo shoot. Photorealistic editorial artwork, not a stock listing photograph. Do not include the black sedan, extra foreground vehicles, people, website copy, UI, buttons, badges, watermarks, artificial speed lines or graphic overlays. Preserve the source car identity rather than redesigning it. Landscape 16:9."
+    },
+    {
+      "name": "hero-alphard",
+      "reference": "public/images/IMG_9182.webp",
+      "styleReference": "public/images/editorial/hero.webp",
+      "generatedSource": "C:/Users/Aditya/.codex/generated_images/01a26841-3bae-7b20-a9de-06ec2981c367/exec-7184af5f-0b6a-4af5-949b-5a91fc2f657c.png",
+      "websiteImage": "public/images/editorial/hero-alphard.webp",
+      "prompt": "Use case: compositing. Asset: wide 16:9 editorial photograph for an existing homepage hero carousel. Image 1 is the approved first hero slide: use it as the composition, dealership, lighting and camera reference. Image 2 is the vehicle identity reference. Create a companion slide identical in photographic direction to Image 1, replacing its black sedan with the white Toyota Alphard/Vellfire luxury MPV from Image 2, preserving its exact boxy body, tall chrome grille, headlights, white paint, tinted windows and black wheels. Match Image 1's warm Auckland golden-hour sunlight from the left, blue sky with scattered white clouds, realistic asphalt, soft sunlit foliage on the far left, and the same green Signet Motors dealership in the background. Keep the physical SIGNET MOTORS logo and original storefront text accurate; do not invent signs or change contact details. Position the entire vehicle, all wheels and bumper visible, in the RIGHT 65% of the frame, front three-quarter view, nose pointing right and slightly toward camera, similar apparent scale to Image 1. Leave the LEFT 35% as quiet naturally bright cream-toned environment for the existing black website headline. Keep the car richly contrasted, not faded. Aim for the same scene, camera perspective, focal length and colour grading as Image 1 so these slides feel like one photo shoot. Photorealistic editorial artwork, not a stock listing photograph. Do not include the black sedan, extra foreground vehicles, people, website copy, UI, buttons, badges, watermarks, artificial speed lines or graphic overlays. Preserve the source car identity rather than redesigning it. Landscape 16:9."
+    }
+  ]
+}
