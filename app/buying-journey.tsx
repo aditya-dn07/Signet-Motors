@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { CalendarDays, CarFront, Coins, Truck, type LucideIcon } from "lucide-react";
-import { getJourneyState } from "./journey-motion";
+import { getJourneyScrollRange, getJourneyState } from "./journey-motion";
 import SectionLabel from "./section-label";
 
 const steps: { title: string; text: string; icon: LucideIcon }[] = [
@@ -47,7 +47,7 @@ export default function BuyingJourney() {
   const trailRef = useRef<SVGPathElement>(null);
   const carRef = useRef<SVGGElement>(null);
   const activeRef = useRef(0);
-  const selectStaticStep = useRef<((index: number) => void) | null>(null);
+  const selectStep = useRef<((index: number) => void) | null>(null);
   const [activeStep, setActiveStep] = useState(0);
   const [vertical, setVertical] = useState(false);
 
@@ -64,7 +64,9 @@ export default function BuyingJourney() {
     const path = pathRef.current;
     const car = carRef.current;
     const trail = trailRef.current;
-    if (!root || !path || !car || !trail) return;
+    const content = root?.querySelector<HTMLElement>(".journey-content");
+    const sticky = root?.querySelector<HTMLElement>(".journey-sticky");
+    if (!root || !path || !car || !trail || !content || !sticky) return;
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     let frame = 0;
     let visible = true;
@@ -96,18 +98,35 @@ export default function BuyingJourney() {
     };
     const render = () => {
       frame = 0;
-      if (motion.matches || innerHeight < 680) {
+      const padding = getComputedStyle(sticky);
+      const fits = content.offsetHeight + parseFloat(padding.paddingTop) + parseFloat(padding.paddingBottom) <= innerHeight;
+      root.dataset.layout = motion.matches ? "reduced" : fits ? "pinned" : "flow";
+      if (motion.matches) {
         draw(activeRef.current / 3, activeRef.current, false);
         return;
       }
-      const travel = Math.max(1, root.offsetHeight - innerHeight);
-      const { position, activeStep: nextStep } = getJourneyState(-root.getBoundingClientRect().top / travel);
+      const top = root.getBoundingClientRect().top;
+      const buttons = root.querySelectorAll<HTMLButtonElement>(".journey-stop");
+      const first = buttons[0].getBoundingClientRect();
+      const last = buttons[buttons.length - 1].getBoundingClientRect();
+      const range = getJourneyScrollRange({ sectionHeight: root.offsetHeight, viewportHeight: innerHeight, pinned: fits, firstStop: first.top + first.height / 2 - top, lastStop: last.top + last.height / 2 - top });
+      const { position, activeStep: nextStep } = getJourneyState((-top - range.start) / range.distance);
       draw(position, nextStep, true);
     };
-    selectStaticStep.current = index => draw(index / 3, index, false);
+    selectStep.current = index => {
+      if (motion.matches) { draw(index / 3, index, false); return; }
+      const top = root.getBoundingClientRect().top;
+      const buttons = root.querySelectorAll<HTMLButtonElement>(".journey-stop");
+      const first = buttons[0].getBoundingClientRect();
+      const last = buttons[buttons.length - 1].getBoundingClientRect();
+      const range = getJourneyScrollRange({ sectionHeight: root.offsetHeight, viewportHeight: innerHeight, pinned: root.dataset.layout === "pinned", firstStop: first.top + first.height / 2 - top, lastStop: last.top + last.height / 2 - top });
+      window.scrollTo({ top: top + scrollY + range.start + range.distance * index / 3, behavior: "smooth" });
+    };
     const schedule = () => { if (!disposed && !frame && visible) frame = requestAnimationFrame(render); };
     const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; if (visible) schedule(); });
     observer.observe(root);
+    const resize = new ResizeObserver(schedule);
+    resize.observe(content);
     addEventListener("scroll", schedule, { passive: true });
     addEventListener("resize", schedule);
     motion.addEventListener("change", schedule);
@@ -115,10 +134,11 @@ export default function BuyingJourney() {
     void document.fonts.ready.then(schedule);
     return () => {
       disposed = true;
-      selectStaticStep.current = null;
+      selectStep.current = null;
       cancelAnimationFrame(frame);
       clearTimeout(idle);
       observer.disconnect();
+      resize.disconnect();
       removeEventListener("scroll", schedule);
       removeEventListener("resize", schedule);
       motion.removeEventListener("change", schedule);
@@ -126,15 +146,7 @@ export default function BuyingJourney() {
   }, [vertical]);
 
   function goToStep(index: number) {
-    const root = rootRef.current;
-    if (!root) return;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches || innerHeight < 680) {
-      selectStaticStep.current?.(index);
-      return;
-    }
-    const top = root.getBoundingClientRect().top + scrollY;
-    const travel = Math.max(0, root.offsetHeight - innerHeight);
-    scrollTo({ top: top + travel * index / 3, behavior: "smooth" });
+    selectStep.current?.(index);
   }
 
   const stops = vertical ? verticalStops : horizontalStops;

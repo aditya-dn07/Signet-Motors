@@ -37,10 +37,10 @@ export default function ServiceJourney({ title, steps, kind }: { title: string; 
   }, []);
   const ActiveIcon = icons[kind][active];
   return <section ref={root} className={`inner-section service-journey journey-${kind}`} id={`${kind}-journey`} aria-labelledby={`${kind}-journey-title`}>
-    <div className="container"><header className="journey-heading"><div><SectionLabel lead="How It">Works</SectionLabel><h2 id={`${kind}-journey-title`}>{title}</h2></div><span className="journey-chapter-count" aria-hidden="true">{String(active+1).padStart(2,"0")} <span>/</span> 04</span></header>
-      <div className="journey-spread"><div className="journey-scene" aria-hidden="true">
+    <div className="container"><header className="service-journey-heading"><div><SectionLabel lead="How It">Works</SectionLabel><h2 id={`${kind}-journey-title`}>{title}</h2></div><span className="journey-chapter-count" aria-hidden="true">{String(active+1).padStart(2,"0")} <span>/</span> 04</span></header>
+      <div className="journey-spread"><div className="service-journey-scene" aria-hidden="true">
         {kind === "delivery" ? <><div className="journey-map"><RouteDrawing active={active} /><span className="journey-map-label">NZ-WIDE DELIVERY</span></div><div className="journey-panorama"><Image src="/images/editorial/landscape.webp" alt="" fill sizes="(max-width: 760px) 90vw, 42vw" /></div></> : <>
-          <div className="journey-scene-photo"><Image src={kind === "trade" ? "/images/20260417_141828.webp" : "/images/20260420_115202.webp"} alt="" fill sizes="(max-width: 760px) 90vw, 42vw" /><span className="journey-photo-word">{kind === "trade" ? "NEXT" : "JAPAN"}</span></div>
+          <div className="service-journey-scene-photo"><Image src={kind === "trade" ? "/images/20260417_141828.webp" : "/images/20260420_115202.webp"} alt="" fill sizes="(max-width: 760px) 90vw, 42vw" /><span className="journey-photo-word">{kind === "trade" ? "NEXT" : "JAPAN"}</span></div>
           <div className="journey-paper"><span className="journey-paper-label">SIGNET MOTORS <span>{kind === "trade" ? "VEHICLE DETAILS" : "YOUR WISH LIST"}</span></span>{kind === "trade" ? <div className="journey-paper-fields"><span>Make & model</span><span>Year & odometer</span><span>Condition</span><span className="journey-paper-icon-field"><Camera />4-5 current photos</span></div> : <div className="journey-paper-fields"><span>Make & model</span><span>Year range</span><span>Maximum mileage</span><span>Specification</span><span className="journey-paper-icon-field"><Wallet />Budget</span></div>}</div>
         </>}
         <div className="journey-status"><ActiveIcon /><span>{steps[active][0]}</span><strong>{String(active+1).padStart(2,"0")}<small>/04</small></strong></div>

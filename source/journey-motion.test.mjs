@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { getJourneyState } from '../app/journey-motion.ts';
+import { getJourneyState, getJourneyScrollRange } from '../app/journey-motion.ts';
 
 test('arrives at each stop in order', () => {
   for (let step = 0; step < 4; step++) {
@@ -32,4 +32,26 @@ test('clamps outside scroll bounds and rejects non-finite input', () => {
   assert.deepEqual(getJourneyState(-1), { position: 0, activeStep: 0 });
   assert.deepEqual(getJourneyState(2), { position: 1, activeStep: 3 });
   for (const invalid of [NaN, Infinity, -Infinity]) assert.deepEqual(getJourneyState(invalid), { position: 0, activeStep: 0 });
+});
+
+test('short desktop viewports retain the full pinned scroll journey', () => {
+  const range = getJourneyScrollRange({sectionHeight:1690,viewportHeight:650,pinned:true});
+  for(let index=0;index<4;index++){
+    const scroll=range.start+range.distance*index/3;
+    assert.equal(getJourneyState((scroll-range.start)/range.distance).activeStep,index);
+  }
+  assert.equal(range.distance,1040);
+});
+
+test('unpinning a tall mobile journey follows the visible step rows', () => {
+  const range=getJourneyScrollRange({sectionHeight:680,viewportHeight:480,pinned:false,firstStop:210,lastStop:546});
+  assert.equal(range.start,-30);
+  assert.equal(range.distance,336);
+  for(let index=0;index<4;index++)assert.equal(getJourneyState((range.start+range.distance*index/3-range.start)/range.distance).activeStep,index);
+});
+
+test('a very short horizontal layout uses section travel instead of a zero-length step range',()=>{
+  const range=getJourneyScrollRange({sectionHeight:600,viewportHeight:400,pinned:false,firstStop:480,lastStop:480});
+  assert.deepEqual(range,{start:-200,distance:600});
+  assert.equal(getJourneyState((400-range.start)/range.distance).activeStep,3);
 });

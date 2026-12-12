@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useRef, useState, type FormEvent } from "react";
 import { ArrowRight, CalendarDays, Calculator, CarFront, FileCheck, Headset, ChevronLeft, ChevronRight, Mail, MapPin, Phone, ShieldCheck, Star, Truck, Wrench, type LucideIcon } from "lucide-react";
 import FinanceCalculator from "./finance-calculator";
@@ -8,7 +9,7 @@ import BuyingJourney from "./buying-journey";
 import SectionLabel from "./section-label";
 import SiteHeader from "./site-header";
 import SiteFooter from "./site-footer";
-import { vehicles, vehicleLabel, type Vehicle } from "./vehicles";
+import { vehicles, vehicleLabel, vehiclePath, type Vehicle } from "./vehicles";
 
 const email = "signetnz2011@gmail.com";
 const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "");
@@ -49,7 +50,6 @@ function VehiclePhoto({ vehicle, priority = false, sizes = "50vw", className = "
 export default function LandingPage() {
   const [heroIndex, setHeroIndex] = useState(0);
   const [brand, setBrand] = useState("All");
-  const [activeName, setActiveName] = useState("Lexus RX");
   const [expanded, setExpanded] = useState(false);
 
   const [selectedVehicle, setSelectedVehicle] = useState("");
@@ -57,7 +57,7 @@ export default function LandingPage() {
   const formRef = useRef<HTMLFormElement>(null);
   const hero = heroSlides[heroIndex].vehicle;
   const filtered = collection.filter(vehicle => brand === "All" || vehicle.brand === brand);
-  const active = filtered.find(vehicle => vehicle.name === activeName) || filtered[0];
+  const active = filtered[0];
   const alternatives = filtered.filter(vehicle => vehicle.name !== active.name);
   const visibleModels = expanded ? alternatives : alternatives.slice(0, 4);
 
@@ -65,11 +65,6 @@ export default function LandingPage() {
   function filterModels(next: string) {
     setBrand(next);
     setExpanded(false);
-    setActiveName(collection.find(vehicle => next === "All" || vehicle.brand === next)!.name);
-  }
-  function selectModel(name: string) {
-    setActiveName(name);
-    if (matchMedia("(max-width: 760px)").matches) scrollTo("vehicle-stage");
   }
   function enquire(name = "") {
     setSelectedVehicle(name);
@@ -97,7 +92,7 @@ export default function LandingPage() {
         <div className="hero-art" aria-hidden="true">{heroSlides.map(({ image }, index) => <Image key={image} src={image} alt="" fill priority={index === 0} loading={index === 0 ? undefined : "lazy"} fetchPriority={index === 0 ? "high" : "low"} sizes="(max-width: 760px) 100vw, 118vw" quality={90} className={`hero-slide ${heroIndex === index ? "is-active" : ""}`} />)}<div className="hero-blend" /></div>
         <div className="hero-angle" aria-hidden="true" />
         <div className="container hero-inner"><div className="hero-copy"><div className="hero-kicker"><SectionLabel lead="Japanese">imports</SectionLabel><span className="hero-kicker-location">Glen Eden, Auckland</span></div><h1 id="hero-heading">Home of<br />Quality Cars</h1><p className="hero-description">Explore quality cars from Signet Motors, with transparent auction information, finance options, and buyer support across New Zealand.</p><div className="hero-buttons"><a href="#showroom" className="button button-orange">Explore Featured Vehicles<ArrowRight aria-hidden="true" /></a><a href="#finance" className="button button-outline"><Calculator aria-hidden="true" />Calculate Finance</a></div><div className="hero-trust"><div><strong>4.5+ <Star aria-hidden="true" /></strong><span>Auction Grade<br />Transparency</span></div><div><ShieldCheck aria-hidden="true" /><span>Dealership<br />Warranty</span></div><div><Truck aria-hidden="true" /><span>NZ-Wide<br />Delivery</span></div></div></div>
-          <aside className="yard-spotlight" aria-label="Featured vehicle selector"><div className="spotlight-top"><strong>Featured Vehicle</strong><div><button type="button" aria-label="Previous hero vehicle" onClick={() => setHeroIndex(current => (current + heroSlides.length - 1) % heroSlides.length)}><ChevronLeft /></button><span aria-live="polite">{String(heroIndex + 1).padStart(2, "0")} / 03</span><button type="button" aria-label="Next hero vehicle" onClick={() => setHeroIndex(current => (current + 1) % heroSlides.length)}><ChevronRight /></button></div></div><VehiclePhoto vehicle={hero} sizes="300px" className="spotlight-photo" /><div className="spotlight-description"><div><h2>{vehicleLabel(hero)}</h2><p>{hero.category}</p></div><button type="button" className="round-button solid" aria-label={`Explore ${vehicleLabel(hero)}`} onClick={() => { setBrand("All"); setActiveName(hero.name); scrollTo("showroom"); }}><ArrowRight aria-hidden="true" /></button></div></aside>
+          <aside className="yard-spotlight" aria-label="Featured vehicle selector"><div className="spotlight-top"><strong>Featured Vehicle</strong><div><button type="button" aria-label="Previous hero vehicle" onClick={() => setHeroIndex(current => (current + heroSlides.length - 1) % heroSlides.length)}><ChevronLeft /></button><span aria-live="polite">{String(heroIndex + 1).padStart(2, "0")} / 03</span><button type="button" aria-label="Next hero vehicle" onClick={() => setHeroIndex(current => (current + 1) % heroSlides.length)}><ChevronRight /></button></div></div><Link href={vehiclePath(hero)} className="spotlight-model-link" aria-label={`View ${vehicleLabel(hero)} details`}><VehiclePhoto vehicle={hero} sizes="300px" className="spotlight-photo" /></Link><div className="spotlight-description"><div><h2><Link href={vehiclePath(hero)}>{vehicleLabel(hero)}</Link></h2><p>{hero.category}</p></div><Link href={vehiclePath(hero)} className="round-button solid" aria-label={`Explore ${vehicleLabel(hero)}`}><ArrowRight aria-hidden="true" /></Link></div></aside>
         </div>
       </section>
 
@@ -105,8 +100,8 @@ export default function LandingPage() {
 
       <section id="showroom" className="showroom section-pad" aria-labelledby="showroom-title"><div className="container">
         <div className="section-heading"><div><SectionLabel lead="Japanese">Imports</SectionLabel><h2 id="showroom-title">Featured Vehicles</h2><p className="section-intro">Our current Japanese imports selection, with more Toyota, Lexus and other quality vehicles available.</p></div><div className="brand-filters" role="group" aria-label="Filter models by make">{["All", "Lexus", "Toyota"].map(value => <button type="button" key={value} className={brand === value ? "active" : ""} aria-pressed={brand === value} onClick={() => filterModels(value)}>{value === "All" ? "All Vehicles (13)" : value}</button>)}</div></div>
-        <div className="inventory-layout"><article id="vehicle-stage" className="featured-card" aria-labelledby="stage-title"><div className="featured-visual"><VehiclePhoto vehicle={active} sizes="(max-width: 760px) 100vw, 52vw" /><span className="featured-badge"><Star aria-hidden="true" />Featured</span></div><div className="featured-information"><div className="featured-description"><div><h3 id="stage-title" aria-live="polite">{vehicleLabel(active)}</h3><p className="vehicle-category">{active.category}</p><p>{active.description}</p></div><div className="auction-grade"><span>Auction grade</span><strong>4.5+</strong></div></div><div className="featured-actions"><a className="button button-orange" href={active.url} target="_blank" rel="noopener noreferrer">Browse our {active.name} stock<ArrowRight aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a><button type="button" className="button button-outline" onClick={() => enquire(active.name)}><CalendarDays aria-hidden="true" />Book a Viewing</button></div></div></article>
-          <div className="model-collection"><div className="model-grid" role="group" aria-label="Choose a model">{visibleModels.map(vehicle => <button type="button" key={vehicle.name} className="model-card" aria-label={`Select ${vehicleLabel(vehicle)}`} aria-controls="vehicle-stage" onClick={() => selectModel(vehicle.name)}><VehiclePhoto vehicle={vehicle} sizes="(max-width: 760px) 45vw, 24vw" /><span className="model-information"><span><strong>{vehicleLabel(vehicle)}</strong><small>{vehicle.category}</small></span><span className="round-button" aria-hidden="true"><ArrowRight /></span></span></button>)}</div>{alternatives.length > 4 && <button type="button" className="view-models" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? "Show fewer models" : `View all ${filtered.length} models`}<ArrowRight aria-hidden="true" /></button>}</div>
+        <div className="inventory-layout"><article id="vehicle-stage" className="featured-card" aria-labelledby="stage-title"><Link href={vehiclePath(active)} className="featured-visual" aria-label={`View ${vehicleLabel(active)} details`}><VehiclePhoto vehicle={active} sizes="(max-width: 760px) 100vw, 52vw" /><span className="featured-badge"><Star aria-hidden="true" />Featured</span></Link><div className="featured-information"><div className="featured-description"><div><h3 id="stage-title" aria-live="polite"><Link href={vehiclePath(active)}>{vehicleLabel(active)}</Link></h3><p className="vehicle-category">{active.category}</p><p>{active.description}</p></div><div className="auction-grade"><span>Auction grade</span><strong>4.5+</strong></div></div><div className="featured-actions"><a className="button button-orange" href={active.url} target="_blank" rel="noopener noreferrer">Browse our {active.name} stock<ArrowRight aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a><Link href={`${vehiclePath(active)}#vehicle-enquiry`} className="button button-outline"><CalendarDays aria-hidden="true" />Book a Viewing</Link></div></div></article>
+          <div className="model-collection"><div className="model-grid" role="group" aria-label="Explore vehicle models">{visibleModels.map(vehicle => <Link key={vehicle.name} href={vehiclePath(vehicle)} className="model-card" aria-label={`View ${vehicleLabel(vehicle)} details`}><VehiclePhoto vehicle={vehicle} sizes="(max-width: 760px) 45vw, 24vw" /><span className="model-information"><span><strong>{vehicleLabel(vehicle)}</strong><small>{vehicle.category}</small></span><span className="round-button" aria-hidden="true"><ArrowRight /></span></span></Link>)}</div>{alternatives.length > 4 && <button type="button" className="view-models" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? "Show fewer models" : `View all ${filtered.length} models`}<ArrowRight aria-hidden="true" /></button>}</div>
         </div>
         <div className="home-showroom-link"><a className="button button-outline" href="/showroom">View full showroom</a></div>
       </div></section>

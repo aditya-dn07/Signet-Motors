@@ -94,7 +94,7 @@ h1 { font-size:80px; line-height:.98; letter-spacing:-2.7px; }
 .brand-filters button.active { color:white; background:linear-gradient(110deg,#4e9639,#2a6d28); border-color:#408932; }
 .inventory-layout { display:grid; grid-template-columns:1.12fr .88fr; gap:20px; align-items:start; }
 .featured-card { border:1px solid #dfdfd1; border-radius:23px; background:#fcfbf5; overflow:hidden; box-shadow:0 9px 22px #4e4c2b12; position:sticky; top:24px; }
-.featured-visual { height:340px; position:relative; }
+.featured-visual { display:block; height:340px; position:relative; }
 .featured-visual .vehicle-photo { position:absolute; inset:0; }
 .featured-visual img { object-position:center 66%; }
 .featured-badge { position:absolute; left:28px; top:26px; display:inline-flex; align-items:center; gap:6px; padding:5px 10px; font-size:11px; line-height:1.2; text-transform:uppercase; font-weight:800; background:#fffdf7; border-radius:999px; }
@@ -434,9 +434,9 @@ h2 { letter-spacing:-.7px; }
 
 /* A scroll-driven road trip through the buying process. */
 .journey-section { position:relative; background:#f7f6ef; border-block:1px solid #e5e7d9; }
-.journey-section[data-enhanced="true"] { height:260svh; }
+.journey-section[data-layout="pinned"] { height:260svh; }
 .journey-sticky { padding-block:56px; }
-.journey-section[data-enhanced="true"] > .journey-sticky { position:sticky; top:0; height:100svh; display:flex; align-items:center; }
+.journey-section[data-layout="pinned"] > .journey-sticky { position:sticky; top:0; height:100svh; display:flex; align-items:center; }
 .journey-content { min-width:0; }
 .journey-heading-top { display:flex; justify-content:space-between; align-items:center; gap:20px; margin-bottom:15px; }
 .journey-heading .eyebrow { margin:0; }
@@ -506,9 +506,12 @@ h2 { letter-spacing:-.7px; }
   .journey-stop > svg { width:17px; height:17px; }
   .journey-step > p { font-size:13px; }
 }
-@media(max-height:679px),(prefers-reduced-motion:reduce) {
-  .journey-section[data-enhanced="true"] { height:auto; }
-  .journey-section[data-enhanced="true"] > .journey-sticky { position:relative; height:auto; }
+@media(max-height:679px) {
+  .journey-sticky { padding-block:22px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .journey-section[data-layout="pinned"] { height:auto; }
+  .journey-section[data-layout="pinned"] > .journey-sticky { position:relative; height:auto; }
   .journey-speed-lines { display:none; }
   .journey-stop:after { transition:none; }
 }
@@ -638,3 +641,7 @@ h2 { letter-spacing:-.7px; }
 @media(max-width:360px) {
   .search-layout h2,.contact-information h2 { font-size:34px; }
 }
+
+/* Product cards retain their layout while using native page links. */
+.spotlight-model-link { display:block; }
+.spotlight-description h2 a:hover,.featured-description h3 a:hover { color:var(--green); }

@@ -1,14 +1,14 @@
 /* Open editorial spreads and scroll-led service stories. */
 .experience .service-journey { background:#f0f2e7; border-block:1px solid #d8dfcf; padding-block:82px; }
-.journey-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:30px; margin-bottom:58px; }
-.journey-heading h2 { max-width:850px; font-size:clamp(36px,4vw,56px); }
+.service-journey-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:30px; margin-bottom:58px; }
+.service-journey-heading h2 { max-width:850px; font-size:clamp(36px,4vw,56px); }
 .journey-chapter-count { font:italic 37px/1 var(--display); color:#386630; white-space:nowrap; }
 .journey-chapter-count > span { color:#a1b494; margin-inline:10px; }
 .journey-spread { display:grid; grid-template-columns:1fr 1fr; gap:100px; align-items:start; }
-.journey-scene { position:sticky; top:45px; min-width:0; padding-bottom:64px; }
-.journey-scene-photo { position:relative; height:390px; overflow:hidden; border-radius:4px 70px 4px 4px; }
-.journey-scene-photo > img { object-fit:cover; object-position:center 60%; }
-.journey-scene-photo:after { content:""; position:absolute; inset:50% 0 0; background:linear-gradient(transparent,#133b2770); }
+.service-journey-scene { position:sticky; top:45px; min-width:0; padding-bottom:64px; }
+.service-journey-scene-photo { position:relative; height:390px; overflow:hidden; border-radius:4px 70px 4px 4px; }
+.service-journey-scene-photo > img { object-fit:cover; object-position:center 60%; }
+.service-journey-scene-photo:after { content:""; position:absolute; inset:50% 0 0; background:linear-gradient(transparent,#133b2770); }
 .journey-photo-word { position:absolute; left:22px; top:-5px; color:white; font:700 clamp(70px,8vw,116px)/1 var(--display); opacity:.65; -webkit-text-stroke:1px white; color:transparent; z-index:1; letter-spacing:4px; }
 .journey-paper { position:relative; width:76%; margin:-48px 0 0 28px; padding:22px 24px; background:#fffdf8; transform:rotate(-3deg); box-shadow:0 14px 30px #203b2016; border:1px solid #dbded0; z-index:2; }
 .journey-paper:before { content:""; width:70px; height:17px; position:absolute; top:-8px; left:40%; background:#e6cfaa9c; transform:rotate(5deg); }
@@ -37,7 +37,7 @@
 .journey-stops h3 { font:700 30px/1.1 var(--display); margin-top:10px; max-width:430px; }
 .journey-stops p { color:#526047; font-size:16px; line-height:1.65; margin-top:15px; }
 .journey-preorder { background:#faf8f3!important; }
-.journey-preorder .journey-scene-photo { border-radius:80px 4px 4px 4px; }
+.journey-preorder .service-journey-scene-photo { border-radius:80px 4px 4px 4px; }
 .journey-preorder .journey-paper { margin-left:auto; margin-right:15px; transform:rotate(3deg); }
 .journey-delivery .journey-spread { grid-template-columns:1.1fr 1fr; }
 .journey-map { position:relative; background:#e4ecd9; border:1px solid #cedbbf; border-radius:50% 50% 4px 4px; overflow:hidden; }
@@ -175,7 +175,7 @@
 .buying-checklist input:focus-visible + .checklist-box { outline:3px solid #9b4100; outline-offset:4px; }
 @media(max-width:1100px) {
   .journey-spread,.journey-delivery .journey-spread { gap:48px; }
-  .journey-scene-photo { height:320px; }
+  .service-journey-scene-photo { height:320px; }
   .journey-stops h3 { font-size:26px; }
   .journey-stops > li { gap:20px; min-height:210px; padding-bottom:45px; }
   .delivery-editorial > .container,.targeted-story header,.targeted-story-spread,.services-spread,.journal-cover-grid,.article-cover { gap:40px; }
@@ -187,12 +187,12 @@
 }
 @media(max-width:760px) {
   .experience .service-journey,.experience .targeted-story,.experience .services-editorial { padding-block:48px; }
-  .journey-heading { margin-bottom:30px; align-items:start; gap:18px; }
-  .journey-heading h2 { font-size:35px; }
+  .service-journey-heading { margin-bottom:30px; align-items:start; gap:18px; }
+  .service-journey-heading h2 { font-size:35px; }
   .journey-chapter-count { display:none; }
   .journey-spread,.journey-delivery .journey-spread { grid-template-columns:minmax(0,1fr); gap:33px; }
-  .journey-scene { position:relative; top:auto; padding-bottom:0; }
-  .journey-scene-photo { height:auto; aspect-ratio:1.35; border-top-right-radius:45px; }
+  .service-journey-scene { position:relative; top:auto; padding-bottom:0; }
+  .service-journey-scene-photo { height:auto; aspect-ratio:1.35; border-top-right-radius:45px; }
   .journey-photo-word { font-size:74px; }
   .journey-paper { padding:18px 19px; margin-top:-34px; width:82%; margin-left:14px; }
   .journey-paper-label { font-size:7px; gap:7px; }
@@ -275,7 +275,7 @@
   .buying-checklist > label { font-size:15px; gap:13px; }
 }
 @media(max-width:360px) {
-  .journey-heading h2,.targeted-story h2,.services-editorial h2,.delivery-editorial h2,.nationwide-story h2 { font-size:32px; }
+  .service-journey-heading h2,.targeted-story h2,.services-editorial h2,.delivery-editorial h2,.nationwide-story h2 { font-size:32px; }
   .journey-stops h3 { font-size:24px; }
   .journey-paper { width:89%; }
   .services-directory > a { gap:12px; grid-template-columns:36px 1fr 12px; }
