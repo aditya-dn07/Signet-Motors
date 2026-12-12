@@ -10,6 +10,7 @@ import "./editorial-sections.css";
 import "./blog-journal.css";
 import "./showroom.css";
 import "./vehicle-detail.css";
+import "./information-pages.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://signetmotors.co.nz"),

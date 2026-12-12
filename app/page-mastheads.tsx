@@ -11,7 +11,7 @@ function Breadcrumb({ kind }: { kind: PageKind }) {
 }
 function Actions({ kind }: { kind: PageKind }) {
   const page = pageDetails[kind];
-  return <div className="masthead-actions"><Link className="button button-orange" href={page.target}>{page.action}</Link><Link className="inner-text-link" href="/#contact">Contact our team</Link></div>;
+  return <div className="masthead-actions"><Link className="button button-orange" href={page.target}>{page.action}</Link><Link className="inner-text-link" href="/contact">Contact our team</Link></div>;
 }
 function Photo({ kind, className = "" }: { kind: PageKind; className?: string }) {
   const page = pageDetails[kind];

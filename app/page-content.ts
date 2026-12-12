@@ -17,7 +17,7 @@ export const pageDetails = {
   },
   "quality-promise": {
     title: "Quality Used Cars in Auckland and Across NZ", label: "The Signet Difference", image: "20261123_140117.webp", imageAlt: "Toyota Harrier 2766 at Signet Motors",
-    intro: "Learn how Signet Motors selects high-grade Japanese used cars, assesses auction information and provides vehicle preparation and buying services to customers across New Zealand.", action: "Browse Our Stock", target: "/#showroom",
+    intro: "Learn how Signet Motors selects high-grade Japanese used cars, assesses auction information and provides vehicle preparation and buying services to customers across New Zealand.", action: "Browse Our Stock", target: "/showroom",
   },
   blog: {
     title: "Blog", label: "Signet Motors", image: "editorial/about.webp", imageAlt: "Japanese imports outside Signet Motors",

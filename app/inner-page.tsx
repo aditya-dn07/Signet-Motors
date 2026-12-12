@@ -11,8 +11,7 @@ import FinanceOptions from "./finance-options";
 import PageMasthead from "./page-mastheads";
 import ServiceJourney from "./service-journey";
 import BlogJournal from "./blog-journal";
-import terms from "./loan-terms.json";
-import { pageDetails, financeCopy, insuranceCopy, udcCopy, tradeCopy, preOrderCopy, targetedCopy, deliveryCopy, deliveryCostCopy, remoteCopy, deliverySteps, preOrderSteps, tradeSteps, qualityCopy, qualityChecks, preparationCopy, preparationItems, grades, type PageKind } from "./page-content";
+import { pageDetails, financeCopy, insuranceCopy, tradeCopy, preOrderCopy, targetedCopy, deliveryCopy, deliveryCostCopy, remoteCopy, deliverySteps, preOrderSteps, tradeSteps, qualityCopy, qualityChecks, preparationCopy, preparationItems, grades, type PageKind } from "./page-content";
 
 export function pageMetadata(kind: PageKind): Metadata {
   const page = pageDetails[kind];
@@ -26,12 +25,13 @@ export function ProcessLine({ title, steps, kind }: { title: string; steps: stri
   return <ServiceJourney title={title} steps={steps} kind={kind} />;
 }
 function EndNote() {
-  return <section className="inner-end-note"><div className="container"><div><SectionLabel lead="Start">your search</SectionLabel><h2>Find the right Japanese car with Signet Motors</h2></div><Link href="/#contact" className="button button-orange">Contact our team</Link></div></section>;
+  return <section className="inner-end-note"><div className="container"><div><SectionLabel lead="Start">your search</SectionLabel><h2>Find the right Japanese car with Signet Motors</h2></div><Link href="/contact" className="button button-orange">Contact our team</Link></div></section>;
 }
 function FinancePage() {
   return <><section className="inner-section finance-copy-section"><div className="container finance-overview"><div><SectionLabel lead="Flexible">Car Finance</SectionLabel><h2>Flexible Car Finance</h2></div><div className="editorial-copy"><Paragraphs copy={financeCopy} /></div></div></section><FinanceOptions />
-    <section className="inner-section insurance-section"><div className="container insurance-layout"><ShieldCheck aria-hidden="true" /><div className="editorial-copy"><SectionLabel>Insurance</SectionLabel><h2>Insurance Options</h2><p>{insuranceCopy}</p><p>For further information, please refer to our <a href="#loan-terms">Loan Application Terms and Conditions</a>.</p></div></div></section>
-    <section className="inner-section" id="loan-terms" aria-labelledby="loan-terms-title"><div className="container terms-layout"><div className="terms-heading"><SectionLabel lead="UDC">Finance</SectionLabel><h2 id="loan-terms-title">Loan Application Terms &amp; Conditions</h2><p>Signet Motors</p><p className="terms-note">For more information on UDC&apos;s Consumer Credit Contracts, Rates &amp; Fees and Terms &amp; Conditions please <a href="https://www.udc.co.nz/dealer-consumer-documents" target="_blank" rel="noopener noreferrer">click here<span className="sr-only"> (opens in a new tab)</span></a>.</p></div><div><div className="udc-terms"><h3>UDC Finance Terms &amp; Conditions</h3><p>{udcCopy}</p></div><div className="loan-terms-list">{terms.map((section, index) => <details key={section.title} open={index === 0}><summary>{section.title}<span className="faq-toggle" aria-hidden="true" /></summary><div>{section.paragraphs.map((text, paragraph) => <p key={paragraph}>{text}</p>)}</div></details>)}</div></div></div></section></>;
+    <section className="inner-section insurance-section"><div className="container insurance-layout"><ShieldCheck aria-hidden="true" /><div className="editorial-copy"><SectionLabel>Insurance</SectionLabel><h2>Insurance Options</h2><p>{insuranceCopy}</p><p>For further information, please refer to our <a href="/loan-terms">Loan Application Terms and Conditions</a>.</p></div></div></section>
+    <section className="inner-section finance-terms-link"><div className="container insurance-layout"><FileCheck aria-hidden="true" /><div className="editorial-copy"><SectionLabel lead="Finance">Information</SectionLabel><h2>Loan Application Terms &amp; Conditions</h2><Link href="/loan-terms" className="button button-outline">Read Loan Terms</Link></div></div></section></>;
+
 }
 function TradePage() {
   return <><section className="inner-section trade-valuation-section"><div className="container editorial-layout"><div className="editorial-copy"><SectionLabel>Valuation</SectionLabel><h2>Get a Trade-In Valuation for Your Car</h2><Paragraphs copy={tradeCopy} /></div><div id="valuation"><p className="form-introduction">Complete the form with your contact details, vehicle make, model, year, odometer, registration, condition and 4-5 current photos.</p><EnquiryForm kind="trade-ins" /></div></div></section><ProcessLine title="How the Trade-In Process Works" steps={tradeSteps} kind="trade" /></>;

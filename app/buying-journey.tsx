@@ -41,7 +41,8 @@ function JourneyCar() {
   </g>;
 }
 
-export default function BuyingJourney() {
+export default function BuyingJourney({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" }) {
+  const Heading = headingLevel;
   const rootRef = useRef<HTMLElement>(null);
   const pathRef = useRef<SVGPathElement>(null);
   const trailRef = useRef<SVGPathElement>(null);
@@ -153,7 +154,7 @@ export default function BuyingJourney() {
   const route = vertical ? mobilePath : desktopPath;
   return <section ref={rootRef} id="process" className={`journey-section ${vertical ? "is-vertical" : ""}`} aria-labelledby="process-title">
     <div className="journey-sticky"><div className="container journey-content">
-      <div className="journey-heading"><div className="journey-heading-top"><SectionLabel lead="How It">Works</SectionLabel><p className="journey-counter" aria-hidden="true"><strong>{String(activeStep + 1).padStart(2, "0")}</strong><span>/ 04</span></p></div><h2 id="process-title">Buying Your Next Car Is Simple</h2></div>
+      <div className="journey-heading"><div className="journey-heading-top"><SectionLabel lead="How It">Works</SectionLabel><p className="journey-counter" aria-hidden="true"><strong>{String(activeStep + 1).padStart(2, "0")}</strong><span>/ 04</span></p></div><Heading id="process-title">Buying Your Next Car Is Simple</Heading></div>
       <div className="journey-scene">
         <svg className="journey-road" viewBox={vertical ? "0 0 120 448" : "0 0 1200 260"} preserveAspectRatio={vertical ? "none" : "xMidYMid meet"} fill="none" aria-hidden="true">
           <g className="journey-scenery" stroke="#b8c9a9" strokeWidth="1.3"><path d="M270 196V228M258 220H282" /><circle cx="270" cy="190" r="17" fill="#e4eddb" /><circle cx="258" cy="201" r="13" fill="#e4eddb" /><circle cx="281" cy="201" r="13" fill="#e4eddb" /><path d="M874 58V81M864 77H884" /><circle cx="874" cy="50" r="15" fill="#e4eddb" /><circle cx="864" cy="60" r="10" fill="#e4eddb" /><circle cx="884" cy="60" r="10" fill="#e4eddb" /></g>

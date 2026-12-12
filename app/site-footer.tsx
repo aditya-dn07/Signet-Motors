@@ -2,7 +2,7 @@
 import Image from "next/image";
 import { MapPin } from "lucide-react";
 const email = "signetnz2011@gmail.com";
-const footerLinks = [["Showroom","/showroom"],["Finance","/finance"],["Trade-ins","/trade-ins"],["Delivery","/delivery"],["Pre-order","/pre-order"],["Quality Promise","/quality-promise"],["Blog","/blog"]];
+const footerLinks = [["About","/about"],["Buying Process","/process"],["FAQ","/faq"],["Showroom","/showroom"],["Finance","/finance"],["Trade-ins","/trade-ins"],["Delivery","/delivery"],["Pre-order","/pre-order"],["Quality Promise","/quality-promise"],["Blog","/blog"]];
 function SocialIcon({ name }: { name: "facebook" | "instagram" | "tiktok" | "youtube" }) {
   return <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.7">
     {name === "facebook" && <path d="M13.5 21V12.5H16L16.5 9.5H13.5V8C13.5 7 14 6.5 15 6.5H16.5V3.8C15.8 3.6 15 3.5 14 3.5C11.5 3.5 10 5 10 7.7V9.5H7.5V12.5H10V21Z" fill="currentColor" stroke="none" />}
@@ -13,19 +13,19 @@ function SocialIcon({ name }: { name: "facebook" | "instagram" | "tiktok" | "you
 }
 
 
-export default function SiteFooter({onEnquire}: {onEnquire?: () => void}) { return (
+export default function SiteFooter() { return (
     <footer className="site-footer">
       <div className="container site-footer-main">
         <div className="site-footer-brand">
           <a href="/" aria-label="Signet Motors home"><Image src="/images/signet-logo.png" alt="Signet Motors" width={190} height={72} /></a>
           <h2>Home of<br />Quality Cars</h2>
           <p>Japanese imports<br />Glen Eden, Auckland</p>
-          {onEnquire ? <button type="button" className="button button-orange" onClick={onEnquire}>Book a Viewing</button> : <a className="button button-orange" href="/#contact">Book a Viewing</a>}
+          <a className="button button-orange" href="/contact?enquiry=viewing">Book a Viewing</a>
         </div>
         <nav className="site-footer-explore" aria-label="Footer navigation">
           <h3>Explore</h3>
           {footerLinks.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
-          <a href="/#contact">Contact</a>
+          <a href="/contact">Contact</a>
         </nav>
         <div className="site-footer-visit">
           <h3>Visit Our Showroom</h3>
@@ -45,6 +45,6 @@ export default function SiteFooter({onEnquire}: {onEnquire?: () => void}) { retu
           </nav>
         </div>
       </div>
-      <div className="container site-footer-bottom"><p>© {new Date().getFullYear()} Signet Motors. All rights reserved.</p><div className="footer-legal"><a href="/finance#loan-terms">Loan Terms</a><a href="https://signetmotors.co.nz/privacy/" target="_blank" rel="noopener noreferrer">Privacy<span className="sr-only"> (opens in a new tab)</span></a></div><a href="#top">Back to top</a></div>
+      <div className="container site-footer-bottom"><p>© {new Date().getFullYear()} Signet Motors. All rights reserved.</p><div className="footer-legal"><a href="/loan-terms">Loan Terms</a><a href="/privacy">Privacy</a></div><a href="#top">Back to top</a></div>
     </footer>
 ); }
