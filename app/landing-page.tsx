@@ -14,10 +14,9 @@ import SiteFooter from "./site-footer";
 import HeroContactForm from "./hero-contact-form";
 import VehicleHighlights from "./vehicle-highlights";
 import VehicleFilterFields from "./vehicle-filter-fields";
-import StockSearchResults from "./stock-search-results";
-import { getModelStock, stockSnapshot } from "./stock-snapshot";
-import { defaultShowroomFilters, filterShowroom, hasStockRanges, matchingStockExamples, type ShowroomFilters } from "./showroom-models";
-import { vehicles, vehicleLabel, vehiclePath, type Vehicle } from "./vehicles";
+import { stockVehicles, filterStockVehicles, checkedLabel, stockMoney } from "./stock-vehicles";
+import { defaultShowroomFilters, type ShowroomFilters } from "./showroom-models";
+import { vehicles, vehicleLabel, vehiclePath, vehicleImage, type Vehicle } from "./vehicles";
 
 const email = "signetnz2011@gmail.com";
 const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "");
@@ -27,7 +26,7 @@ const heroSlides = [
   { vehicle: getVehicle("Lexus RX"), image: "/images/editorial/hero-rx.webp" },
   { vehicle: getVehicle("Toyota Alphard"), image: "/images/editorial/hero-alphard.webp" },
 ];
-const collection = ["Lexus RX", "Toyota C-HR", "Lexus LS", "Toyota Alphard", "Toyota Estima", "Lexus IS", "Toyota Harrier", "Toyota Aqua", "Toyota Prius", "Toyota Spade", "Lexus NX", "Lexus CT", "Lexus GS/IS 350"].map(getVehicle);
+const collection = stockVehicles;
 const benefits: { icon: LucideIcon; title: string; text: string }[] = [
   { icon: CarFront, title: "Quality Japanese Imports", text: "Directly sourced from Japanese auctions." },
   { icon: Star, title: "Auction Grade Transparency", text: "Our minimum standard is 4.5 Japanese auction grade." },
@@ -48,7 +47,7 @@ function Laurel({ flipped = false }: { flipped?: boolean }) {
 }
 
 function VehiclePhoto({ vehicle, priority = false, sizes = "50vw", className = "" }: { vehicle: Vehicle; priority?: boolean; sizes?: string; className?: string }) {
-  return <div className={`vehicle-photo ${className}`}><Image src={`/images/${vehicle.image}`} alt={`${vehicleLabel(vehicle)} at Signet Motors`} fill priority={priority} sizes={sizes} quality={priority ? 90 : 80} /></div>;
+  return <div className={`vehicle-photo ${className}`}><Image unoptimized src={vehicleImage(vehicle)} alt={`${vehicleLabel(vehicle)} at Signet Motors`} fill priority={priority} sizes={sizes} quality={priority ? 90 : 80} /></div>;
 }
 
 export default function LandingPage() {
@@ -62,15 +61,7 @@ export default function LandingPage() {
   const [formStatus, setFormStatus] = useState("");
   const [heroFormStatus, setHeroFormStatus] = useState("");
   const hero = heroSlides[heroIndex].vehicle;
-  const filtered = filterShowroom(filters, collection);
-  const rangesActive = hasStockRanges(filters);
-  const rangeListingCount = filtered.reduce((sum, vehicle) => sum + matchingStockExamples(vehicle, filters).length, 0);
-  const matchingListings = filtered.reduce((total, vehicle) => {
-    const stock = getModelStock(vehicle.name);
-    return total + (filters.hybridOnly || filters.fuel !== "All"
-      ? Object.entries(stock?.fuelCounts || {}).reduce((count, [fuel, listings]) => count + ((filters.hybridOnly ? /hybrid/i.test(fuel) : fuel.toLowerCase().includes(filters.fuel.toLowerCase())) ? listings : 0), 0)
-      : stock?.count || 0);
-  }, 0);
+  const filtered = filterStockVehicles(filters, collection);
   const active = filtered[0];
   const alternatives = filtered.slice(1);
   const visibleModels = expanded ? alternatives : alternatives.slice(0, 4);
@@ -116,10 +107,9 @@ export default function LandingPage() {
       <section id="showroom" className="showroom section-pad" aria-labelledby="showroom-title"><div className="container">
         <div className="section-heading"><div><SectionLabel lead="Japanese">Imports</SectionLabel><h2 id="showroom-title">Featured Vehicles</h2><p className="section-intro">Our current Japanese imports selection, with more Toyota, Lexus and other quality vehicles available.</p></div><div className="brand-filters" role="group" aria-label="Filter models by make">{["All", "Lexus", "Toyota"].map(value => <button type="button" key={value} className={brand === value ? "active" : ""} aria-pressed={brand === value} onClick={() => filterModels(value)}>{value === "All" ? "All makes" : value}</button>)}</div></div>
         <div className="vehicle-filter-panel"><div className="vehicle-filter-heading"><span><SlidersHorizontal aria-hidden="true" />Find the right fit</span><button type="button" className="home-inventory-reset" onClick={resetFilters}><RotateCcw aria-hidden="true" />Reset filters</button></div><VehicleFilterFields filters={filters} onChange={updateFilters} /><div className="vehicle-filter-bottom"><span>Filter by model, budget and distance travelled.</span><label>Sort by<select value={filters.sort} onChange={event => updateFilters({ sort: event.target.value as ShowroomFilters["sort"] })}><option value="featured">Featured first</option><option value="name">Model name A–Z</option></select></label></div></div>
-        <p className="home-inventory-results" role="status" aria-live="polite">{rangesActive ? `${rangeListingCount} verified ${rangeListingCount === 1 ? "listing" : "listings"} in ${filtered.length} model ${filtered.length === 1 ? "range" : "ranges"}` : `${filtered.length} model ranges · ${matchingListings} Trade Me listings`} · Checked {stockSnapshot.checkedLabel}</p>
-        {rangesActive && <StockSearchResults vehicles={filtered} filters={filters} />}
-        {active ? !rangesActive && <div className="inventory-layout"><article id="vehicle-stage" className="featured-card" aria-labelledby="stage-title"><Link href={vehiclePath(active)} className="featured-visual" aria-label={`View ${vehicleLabel(active)} details`}><VehiclePhoto vehicle={active} sizes="(max-width: 760px) 100vw, 52vw" /><span className="featured-badge"><Star aria-hidden="true" />Featured</span></Link><div className="featured-information"><div className="featured-description"><div><h3 id="stage-title" aria-live="polite"><Link href={vehiclePath(active)}>{vehicleLabel(active)}</Link></h3><p className="vehicle-category">{active.category}</p><p>{active.description}</p></div><div className="auction-grade"><span>Auction grade</span><strong>4.5+</strong></div></div><VehicleHighlights vehicle={active} /><div className="featured-actions"><a className="button button-orange" href={active.url} target="_blank" rel="noopener noreferrer">Browse our {active.name} stock<ArrowRight aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a><Link href={`${vehiclePath(active)}#vehicle-enquiry`} className="button button-outline"><CalendarDays aria-hidden="true" />Book a Viewing</Link></div></div></article>
-          <div className="model-collection"><div className="model-grid" role="group" aria-label="Explore vehicle models">{visibleModels.map(vehicle => <Link key={vehicle.name} href={vehiclePath(vehicle)} className="model-card" aria-label={`View ${vehicleLabel(vehicle)} details`}><VehiclePhoto vehicle={vehicle} sizes="(max-width: 760px) 45vw, 24vw" /><span className="model-information"><span><strong>{vehicleLabel(vehicle)}</strong><small>{vehicle.category}</small></span><span className="round-button" aria-hidden="true"><ArrowRight /></span></span><VehicleHighlights vehicle={vehicle} /></Link>)}</div>{alternatives.length > 4 && <button type="button" className="view-models" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? "Show fewer models" : `View all ${filtered.length} models`}<ArrowRight aria-hidden="true" /></button>}</div>
+        <p className="home-inventory-results" role="status" aria-live="polite">{filtered.length} {filtered.length === 1 ? "vehicle" : "vehicles"} · Full details and photos · Checked {checkedLabel}</p>
+        {active ? <div className="inventory-layout"><article id="vehicle-stage" className="featured-card" aria-labelledby="stage-title"><Link href={vehiclePath(active)} className="featured-visual" aria-label={`View ${vehicleLabel(active)} details`}><VehiclePhoto vehicle={active} sizes="(max-width: 760px) 100vw, 52vw" /><span className="featured-badge"><Star aria-hidden="true" />Featured</span></Link><div className="featured-information"><div className="featured-description"><div><h3 id="stage-title" aria-live="polite"><Link href={vehiclePath(active)}>{vehicleLabel(active)}</Link></h3><p className="vehicle-category">{active.category}</p><p>{active.summary}</p></div><div className="auction-grade home-stock-price"><span>Asking price</span><strong>{stockMoney(active.price)}</strong></div></div><VehicleHighlights vehicle={active} /><div className="featured-actions"><Link className="button button-orange" href={vehiclePath(active)}>View vehicle details<ArrowRight aria-hidden="true" /></Link><Link href={`${vehiclePath(active)}#vehicle-enquiry`} className="button button-outline"><CalendarDays aria-hidden="true" />Book a Viewing</Link></div></div></article>
+          <div className="model-collection"><div className="model-grid" role="group" aria-label="Explore vehicle models">{visibleModels.map(vehicle => <Link key={vehicle.name} href={vehiclePath(vehicle)} className="model-card" aria-label={`View ${vehicleLabel(vehicle)} details`}><VehiclePhoto vehicle={vehicle} sizes="(max-width: 760px) 45vw, 24vw" /><span className="model-information"><span><strong>{vehicleLabel(vehicle)}</strong><small>{vehicle.category}</small></span><span className="round-button" aria-hidden="true"><ArrowRight /></span></span><VehicleHighlights vehicle={vehicle} /></Link>)}</div>{alternatives.length > 4 && <button type="button" className="view-models" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? "Show fewer models" : `View all ${filtered.length} vehicles`}<ArrowRight aria-hidden="true" /></button>}</div>
         </div> : <div className="home-inventory-empty"><CarFront aria-hidden="true" /><h3>No matching vehicles</h3><p>Try a wider price, year or odometer range, or clear your filters.</p><button type="button" className="button button-outline" onClick={resetFilters}>Clear filters</button></div>}
         <div className="home-showroom-link"><a className="button button-outline" href="/showroom">View all vehicles</a></div>
       </div></section>

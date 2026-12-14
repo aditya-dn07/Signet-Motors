@@ -33,7 +33,7 @@ export function showroomFiltersFromQuery(query: Record<string, string | string[]
     search: value("search").slice(0, 200),
     model: value("model").slice(0, 100),
     brand: brand === "Toyota" || brand === "Lexus" ? brand : "All",
-    body: body === "SUV" || body === "Sedan" || body === "Hatchback" || body === "Family" ? body : "All",
+    body: body === "SUV" || body === "Sedan" || body === "Hatchback" || body === "Family" || body === "Wagon" ? body : "All",
     hybridOnly: value("hybridOnly") === "true",
     fuel: value("fuel") === "Hybrid" || value("fuel") === "Petrol" ? value("fuel") as ShowroomFilters["fuel"] : "All",
     sort: value("sort") === "name" ? "name" : "featured",

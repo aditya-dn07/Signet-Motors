@@ -12,6 +12,7 @@ const config: NextConfig = {
     ];
   },
   images: {
+    remotePatterns: [{ protocol: "https", hostname: "trademe.tmcdn.co.nz", pathname: "/photoserver/**" }],
     formats: ["image/avif", "image/webp"],
     qualities: [75, 80, 90],
   },

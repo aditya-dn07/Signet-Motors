@@ -5,11 +5,15 @@ export type Vehicle = {
   documentReference?: string;
   image?: string;
   brand: "Toyota" | "Lexus";
-  type: "SUV" | "Sedan" | "Hatchback" | "Family";
+  type: "SUV" | "Sedan" | "Hatchback" | "Family" | "Wagon";
   hybrid: boolean;
   hybridAvailable?: boolean;
   variants?: string[];
   url: string;
+  stockId?: string;
+  slug?: string;
+  price?: number;
+  kilometres?: number;
 };
 
 export const vehicleLabel = (vehicle: Vehicle) => [vehicle.name, vehicle.documentReference].filter(Boolean).join(" ");
@@ -32,6 +36,7 @@ export const vehicles: Vehicle[] = [
   { name: "Toyota Estima", variants: ["Aeras","Hybrid","Petrol"], image: "toyota-estima.webp", category: "Family Vehicle", description: "Spacious family car, with a minimal impact on your fuel bill and environmental footprint.", brand: "Toyota", type: "Family", hybrid: false, hybridAvailable: true, url: `${tradeMe}toyota/estima/search?search_string=signet&sort_order=motorspriceasc` },
 ];
 
-export const vehicleSlug = (vehicle: Vehicle) => vehicle.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+export const vehicleSlug = (vehicle: Vehicle) => vehicle.slug || vehicle.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 export const vehiclePath = (vehicle: Vehicle) => `/showroom/${vehicleSlug(vehicle)}`;
 export const getVehicleBySlug = (slug: string) => vehicles.find(vehicle => vehicleSlug(vehicle) === slug);
+export const vehicleImage = (vehicle: Vehicle) => vehicle.image?.startsWith("https://") ? vehicle.image : `/images/${vehicle.image}`;

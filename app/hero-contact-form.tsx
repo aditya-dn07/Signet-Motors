@@ -2,7 +2,7 @@
 
 import { ArrowRight } from "lucide-react";
 import type { FormEvent } from "react";
-import { vehicles } from "./vehicles";
+import { stockVehicles as vehicles } from "./stock-vehicles";
 
 export default function HeroContactForm({ onSubmit, status }: { onSubmit: (event: FormEvent<HTMLFormElement>) => void; status: string }) {
   return <form name="hero-enquiry" className="hero-contact-form" aria-labelledby="hero-contact-title" onSubmit={onSubmit}>

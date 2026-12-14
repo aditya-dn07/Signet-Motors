@@ -1,0 +1,9 @@
+{
+  "checkedAt":"2026-12-14",
+  "photoCount":240,
+  "fingerprints":{"5634526798":"a850f5f6","6172648060":"b9c7514e","6229953610":"45eb6823","6216568958":"89473fd1","6265488806":"848d1cae","6255958681":"8357e387","6183566667":"7188d6ba","5723409135":"65df5243","6255985277":"a59a01e0","6279366504":"c752e159","4840757717":"99f7e747","6255943258":"7a87b58b","6244995633":"6e2f76ac","5621313119":"c466b6a8","6183589333":"63ffbb0c"},
+  "historyReports":{
+    "6265488806":{"registration":"MPH496","providedAt":"5 December 2026, 1:50 PM","provider":"MotorWeb","checks":{"Stolen vehicle check":"Passed","Damaged import check":"Passed","Re-registered check":"Passed","Money owing":"Unavailable"}},
+    "4840757717":{"registration":"QUS777","providedAt":"8 October 2024, 4:00 AM","provider":"MotorWeb","checks":{"Stolen vehicle check":"Passed","Damaged import check":"Passed","Re-registered check":"Passed","Money owing":"Unavailable"}}
+  }
+}

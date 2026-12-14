@@ -6,8 +6,8 @@ import { calculateFinance, type Frequency } from "./finance";
 
 export const formatMoney = (amount: number) => new Intl.NumberFormat("en-NZ", { style: "currency", currency: "NZD", minimumFractionDigits: 2 }).format(amount);
 
-export default function FinanceCalculator({ onEnquire }: { onEnquire: () => void }) {
-  const [cost, setCost] = useState(15000);
+export default function FinanceCalculator({ onEnquire, initialCost = 15000 }: { onEnquire: () => void; initialCost?: number }) {
+  const [cost, setCost] = useState(initialCost);
   const [deposit, setDeposit] = useState(1500);
   const [months, setMonths] = useState(48);
   const [frequency, setFrequency] = useState<Frequency>("weekly");
@@ -20,7 +20,7 @@ export default function FinanceCalculator({ onEnquire }: { onEnquire: () => void
       <div><span className="mono-label">Estimated UDC repayment</span><div className="repayment-row"><output id="calc-repayment">{formatMoney(result.repayment)}</output><span>{frequencyLabel}</span></div></div>
       <div className="total-summary"><span className="mono-label">Full term amount payable</span><output id="calc-total">{formatMoney(result.totalPayable)}</output></div>
     </div>
-    <div className="slider-field"><div><label htmlFor="cost-slider">Vehicle cost (NZD)</label><output htmlFor="cost-slider">{whole(cost)}</output></div><input id="cost-slider" type="range" min={5000} max={60000} step={500} value={cost} onChange={e => { const next = Number(e.target.value); setCost(next); setDeposit(current => Math.min(current, next - 1000)); }} aria-valuetext={whole(cost)} /></div>
+    <div className="slider-field"><div><label htmlFor="cost-slider">Vehicle cost (NZD)</label><output htmlFor="cost-slider">{whole(cost)}</output></div><input id="cost-slider" type="range" min={5000} max={Math.max(60000, initialCost)} step={10} value={cost} onChange={e => { const next = Number(e.target.value); setCost(next); setDeposit(current => Math.min(current, next - 1000)); }} aria-valuetext={whole(cost)} /></div>
     <div className="slider-field"><div><label htmlFor="deposit-slider">Deposit (NZD)</label><output htmlFor="deposit-slider">{whole(deposit)}</output></div><input id="deposit-slider" type="range" min={0} max={Math.min(20000, cost - 1000)} step={500} value={deposit} onChange={e => setDeposit(Number(e.target.value))} aria-valuetext={whole(deposit)} /></div>
     <div className="calculator-options">
       <div><span className="mono-label">Term</span><div className="option-buttons" role="group" aria-label="Finance term">{[24,36,48,60].map(term => <button type="button" key={term} aria-pressed={months === term} className={months === term ? "active" : ""} onClick={() => setMonths(term)} aria-label={`${term} months`}>{term}m</button>)}</div></div>

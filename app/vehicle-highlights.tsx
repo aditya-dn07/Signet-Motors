@@ -1,8 +1,9 @@
-import { CarFront, Check, Globe, Leaf, ShieldCheck, type LucideIcon } from "lucide-react";
+import { CarFront, Check, Fuel, Gauge, Globe, Leaf, ShieldCheck, type LucideIcon } from "lucide-react";
 import type { Vehicle } from "./vehicles";
 import { getModelStock } from "./stock-snapshot";
 
 export function vehicleHighlights(vehicle: Vehicle): { icon: LucideIcon; text: string }[] {
+  if (vehicle.stockId && vehicle.kilometres !== undefined) return [{icon:Gauge,text:`${vehicle.kilometres.toLocaleString("en-NZ")} km`},{icon:Fuel,text:vehicle.hybrid?"Hybrid":"Petrol"},{icon:CarFront,text:vehicle.type==="Family"?"MPV / Family":vehicle.type}];
   const stock = getModelStock(vehicle.name);
   const fuels = stock ? Object.keys(stock.fuelCounts) : [];
   const fuelLabel = fuels.length > 1 ? "Multiple powertrains" : fuels[0] || (vehicle.hybrid ? "Hybrid" : "Japanese import");
