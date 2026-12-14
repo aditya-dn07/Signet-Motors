@@ -1,25 +1,8 @@
-/* Keep the original homepage design; add hero contact and inventory tools. */
+/* Keep the original homepage design with vehicle navigation and inventory tools. */
+.home-layout .hero::after { content:none; }
 .home-layout .home-about-button { margin-top:24px; }
-.home-hero-contact-panel { position:absolute; top:75px; right:0; width:460px; max-width:46%; border:1px solid #e0e4d5; border-radius:20px; overflow:hidden; background:#fdfdf7; box-shadow:0 10px 32px #11231522; }
-.home-hero-contact-panel .hero-contact-form { padding:27px; background:#fdfdf7; border:0; border-radius:0; box-shadow:none; }
-.home-hero-contact-panel .hero-contact-form h2 { font-family:var(--display); font-size:32px; letter-spacing:-.6px; }
-.home-hero-contact-panel .hero-contact-form input,.home-hero-contact-panel .hero-contact-form select { background:#fffefa; border-color:#d6dfca; border-radius:7px; }
-.home-hero-contact-panel .hero-contact-form .button { border-radius:999px; background:linear-gradient(100deg,#c64600,#cc4900); border-color:#c64600; }
-.hero-contact-form .dealer-kicker { display:block; font-size:9px; letter-spacing:1.6px; margin-bottom:9px; }
-.hero-contact-form h2 { line-height:1.1; }
-.hero-contact-intro { margin:10px 0 21px; color:#75826b; font-size:13px; line-height:1.6; }
-.hero-contact-form label { display:block; min-width:0; color:#607652; font-size:11px; font-weight:500; }
-.hero-contact-form > label { margin-top:13px; }
-.hero-contact-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-.hero-contact-row + .hero-contact-row { margin-top:13px; }
-.hero-contact-form input:not([type=checkbox]),.hero-contact-form select,.hero-contact-form textarea { display:block; width:100%; min-width:0; border:1px solid #d6dfca; border-radius:7px; background:#fffefa; padding:10px 11px; color:#3f5836; font:400 13px/1.45 var(--body); margin-top:5px; }
-.hero-contact-form input:not([type=checkbox]),.hero-contact-form select { height:42px; }
-.hero-contact-form textarea { resize:vertical; min-height:85px; max-height:180px; }
-.hero-contact-form input:focus-visible,.hero-contact-form select:focus-visible,.hero-contact-form textarea:focus-visible { outline:2px solid #568040; outline-offset:2px; }
-.hero-contact-form > .button { width:100%; min-height:44px; margin-top:19px; font-size:13px; }
-.hero-contact-helper { font-size:10px; line-height:1.6; color:#819173; text-align:center; margin-top:11px; }
-.hero-contact-status { font-size:11px; line-height:1.6; color:#426737; margin-top:13px; }
-.home-hero-selector { display:flex; align-items:center; justify-content:space-between; gap:12px; border-top:1px solid #dfe6d5; background:#f0f4e8; padding:12px 20px; }
+.home-hero-vehicle-panel { position:absolute; bottom:140px; right:0; width:340px; max-width:46%; border:1px solid #e0e4d5; border-radius:20px; overflow:hidden; background:#fdfdf7; box-shadow:0 10px 32px #11231522; }
+.home-hero-selector { display:flex; align-items:center; justify-content:space-between; gap:12px; background:#f0f4e8; padding:12px 20px; }
 .home-hero-selector > a { display:flex; align-items:center; gap:8px; min-width:0; font-size:13px; font-weight:600; color:#37672f; }
 .home-hero-selector > a > svg { width:14px; height:14px; }
 .home-hero-selector > div { display:flex; align-items:center; gap:5px; flex-shrink:0; font-size:10px; color:#66785a; }
@@ -37,7 +20,7 @@
 .home-inventory-hybrid > svg { width:15px; height:15px; }
 .home-inventory-reset { display:flex; align-items:center; gap:6px; padding:9px 0; border:0; background:transparent; color:#a3440b; font-size:12px; }
 .home-inventory-reset > svg { width:14px; height:14px; }
-.home-inventory-results { color:#68765c; font-size:12px; margin:16px 0 22px; }
+.home-layout .vehicle-filter-panel { margin-bottom:22px; }
 .home-layout .featured-information > .dealer-card-highlights { border-top:1px solid #dce3d2; padding-top:15px; margin-top:18px; margin-bottom:0; font-size:13px; gap:12px 20px; }
 .home-layout .model-card > .dealer-card-highlights { padding:0 18px; margin:0 0 17px; gap:8px 12px; font-size:10px; }
 .home-layout .model-card > .dealer-card-highlights svg { width:14px; height:14px; }
@@ -46,16 +29,13 @@
 .home-inventory-empty h3 { font-family:var(--display); font-size:30px; }
 .home-inventory-empty p { font-size:15px; margin:12px 0 20px; color:#6a7c5c; }
 @media(max-width:1150px) {
-  .home-hero-contact-panel { top:65px; width:390px; }
-  .home-hero-contact-panel .hero-contact-form { padding:23px; }
+  .home-hero-vehicle-panel { width:320px; }
   .home-inventory-tools { flex-wrap:wrap; gap:12px 18px; }
   .home-inventory-search { flex-basis:45%; }
   .home-layout .model-card > .dealer-card-highlights { padding-inline:14px; }
 }
 @media(max-width:950px) {
-  .home-hero-contact-panel { max-width:46%; }
-  .home-hero-contact-panel .hero-contact-form { padding:20px; }
-  .home-hero-contact-panel .hero-contact-form h2 { font-size:29px; }
+  .home-hero-vehicle-panel { max-width:46%; }
   .home-hero-selector { padding:10px 13px; }
   .home-hero-selector > a { font-size:11px; }
   .home-hero-selector > a > svg { display:none; }
@@ -64,9 +44,7 @@
 @media(max-width:760px) {
   .home-layout .hero,.home-layout .hero-inner { min-height:0; }
   .home-layout .hero-inner { padding-block:34px 85px; }
-  .home-hero-contact-panel { position:relative; top:auto; right:auto; width:100%; max-width:440px; margin:245px auto 0; }
-  .home-hero-contact-panel .hero-contact-form { padding:25px; }
-  .home-hero-contact-panel .hero-contact-form h2 { font-size:32px; }
+  .home-hero-vehicle-panel { position:relative; bottom:auto; right:auto; width:100%; max-width:440px; margin:245px auto 0; }
   .home-hero-selector { padding:12px 20px; }
   .home-hero-selector > a { font-size:13px; }
   .home-hero-selector > a > svg { display:block; }
@@ -82,9 +60,7 @@
   .home-layout .model-card > .dealer-card-highlights { padding-inline:12px; gap:7px 10px; }
 }
 @media(max-width:360px) {
-  .home-hero-contact-panel { margin-top:230px; }
-  .home-hero-contact-panel .hero-contact-form { padding:20px; }
-  .home-hero-contact-panel .hero-contact-form h2 { font-size:29px; }
+  .home-hero-vehicle-panel { margin-top:230px; }
   .home-hero-selector { padding-inline:14px; }
   .home-inventory-hybrid { flex-basis:100%; }
   .home-layout .model-card > .dealer-card-highlights { font-size:9px; padding-inline:10px; }
