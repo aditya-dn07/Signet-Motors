@@ -1,0 +1,74 @@
+/* Vehicle pages follow the homepage cream, green and orange brand palette. */
+.vehicle-experience {
+  --product-ink:var(--ink);
+  --product-muted:var(--muted);
+  --product-subtle:#68765c;
+  --product-line:var(--line);
+  --product-surface:#ffffff;
+  --product-soft:var(--paper);
+  --product-accent:#c64600;
+  --product-accent-hover:#a93d00;
+  background:var(--product-surface);
+  color:var(--product-ink);
+}
+.vehicle-experience :is(h1,h2,h3,h4,.product-price > strong,.product-range-facts dd,.product-stock-row-price strong,.product-stock-year > span,.dealer-facts dd,.repayment-row output,.total-summary output,.dealer-card-stock-price > strong) { color:var(--product-ink); }
+.vehicle-experience :is(.product-lead,.product-category,.product-section-intro,.product-description-copy p,.product-included > p,.product-stock-row-details > p,.product-stock-row-details li,.product-stock-footer p,.product-model-photo-note,.product-summary-note,.product-gallery-note,.product-stock-row-price > span,.product-example-heading > span,.product-checked,.product-price > p,.product-price > span,.product-price small,.product-range-facts dt,.dealer-facts dt,.dealer-facts [role=tabpanel] > p,.dealer-card-highlights,.dealer-card-description,.dealer-card-assurance,.dealer-card-location,.dealer-card-stock-price > span,.dealer-card-stock-price > small,.dealer-card-category > span,.calculator-disclaimer,.repayment-row > span,.mono-label,.vehicle-enquiry-intro > p:not(.eyebrow),.vehicle-finance-intro > p:not(.eyebrow),.vehicle-finance-identity p,.vehicle-enquiry-contact a,.vehicle-enquiry-form label:not(.vehicle-enquiry-consent),.vehicle-enquiry-consent,.vehicle-enquiry-helper) { color:var(--product-muted); }
+.vehicle-experience :is(.product-eyebrow,.product-showcase-copy .product-eyebrow,.product-contact-inline > a,.product-section-heading > a,.product-stock-footer > a,.product-included > a,.product-anchor-nav a:last-child,.dealer-facts [role=tabpanel] > p a,.vehicle-finance-intro h2 em,.vehicle-enquiry-intro h2 em,.dealer-card-category,.dealer-card-links > a:last-child,.vehicle-finance-identity span,.vehicle-form-heading .eyebrow) { color:var(--product-accent); }
+.vehicle-experience :is(.product-showcase,.vehicle-finance-section,.product-related) { background:var(--product-soft); border-color:var(--product-line); }
+.vehicle-experience :is(.product-content,.vehicle-enquiry-section,.product-anchor-nav,.finance-calculator,.vehicle-enquiry-form,.product-details-section .dealer-facts [role=tabpanel],.dealer-vehicle-card) { background:var(--product-surface); border-color:var(--product-line); }
+.vehicle-experience .product-showcase { background:linear-gradient(180deg,#fff 0%,var(--paper) 100%); }
+.vehicle-experience .product-breadcrumbs { color:var(--product-subtle); }
+.vehicle-experience .product-breadcrumbs a,.vehicle-experience .product-breadcrumbs > span:last-child { color:var(--product-muted); }
+.vehicle-experience :is(.product-price,.product-details-section,.product-stock-row,.product-example-heading,.product-assurance-line,.product-anchor-nav,.vehicle-finance-identity,.vehicle-enquiry-contact,.vehicle-form-heading,.calculator-summary,.dealer-card-assurance,.dealer-fact-tabs,.dealer-facts [role=tabpanel],.dealer-facts [role=tabpanel] > p) { border-color:var(--product-line); }
+.vehicle-experience .product-price { background:#fff; border:1px solid var(--product-line); border-radius:8px; padding:20px 22px; }
+.vehicle-experience .product-price > strong { font-weight:650; }
+.vehicle-experience .product-showcase-media .dealer-gallery-main { background:#f0f4e8; border-color:#fff; box-shadow:0 16px 38px #163d2a0d; }
+.vehicle-experience .product-showcase-media .dealer-gallery-tag { background:#fffffff2; border-color:#dce3d2; color:#3e5435; }
+.vehicle-experience .dealer-gallery-expand { background:#163d2ae8; }
+.vehicle-experience :is(.dealer-gallery-toolbar,.dealer-gallery-toolbar button,.dealer-gallery-bottom > button,.dealer-gallery-bottom > a,.dealer-gallery-bottom strong) { color:var(--product-muted); }
+.vehicle-experience .product-showcase-media .dealer-gallery-bottom > button img { border-color:var(--product-accent); }
+.vehicle-experience :is(.dealer-gallery-bottom > a svg,.product-stock-row > svg,.product-section-heading > a svg,.product-details-section .dealer-facts dl svg,.dealer-card-highlights svg,.dealer-card-assurance svg,.dealer-preparation svg) { color:var(--product-accent); }
+.vehicle-experience .button.product-primary,.vehicle-experience .calculator-cta .button,.vehicle-experience .vehicle-enquiry-form > .button,.vehicle-experience .dealer-card-links .dealer-primary { background:var(--product-accent); border-color:var(--product-accent); color:#fff; }
+.vehicle-experience .button.product-primary:hover,.vehicle-experience .calculator-cta .button:hover,.vehicle-experience .vehicle-enquiry-form > .button:hover,.vehicle-experience .dealer-card-links .dealer-primary:hover { background:var(--product-accent-hover); border-color:var(--product-accent-hover); }
+.vehicle-experience .button.product-secondary { background:#fff; color:var(--product-ink); border-color:#b9c8ad; }
+.vehicle-experience .button.product-secondary:hover { background:#f0f4e8; border-color:#8da87b; }
+.vehicle-experience .product-anchor-nav a { color:#465044; }
+.vehicle-experience .product-anchor-nav a:hover { color:var(--product-accent); }
+.vehicle-experience .product-stock-row:hover { background:#fff7f1; }
+.vehicle-experience .product-stock-variants { display:flex; flex-wrap:wrap; gap:10px; padding:0; margin:20px 0 28px; list-style:none; }
+.vehicle-experience .product-stock-variants li { display:flex; align-items:center; flex-wrap:wrap; gap:8px; padding:8px 12px; border:1px solid #d6dfca; border-radius:7px; background:#fdfdf7; color:var(--forest); font-size:12px; font-weight:600; }
+.vehicle-experience .product-stock-variants li > span { color:var(--muted); font-size:11px; font-weight:400; }
+.vehicle-experience .product-stock-row-details > p > span { color:#9ca991; }
+.vehicle-experience .product-stock-row-details li + li:before { background:#9ca991; }
+.vehicle-experience .product-stock-row h4 > span { color:#974014; background:#fff3e9; border-color:#f1d4be; }
+.vehicle-experience .product-included { background:var(--product-soft); border-color:var(--product-line); }
+.vehicle-experience .dealer-preparation li { color:#465044; }
+.vehicle-experience .dealer-fact-tabs > button { color:var(--product-muted); }
+.vehicle-experience .dealer-fact-tabs > button[aria-selected=true] { color:var(--product-accent); border-bottom-color:var(--product-accent); }
+.vehicle-experience .product-assurance-line { background:#f0f4e8; }
+.vehicle-experience .product-assurance-line span { color:#465044; }
+.vehicle-experience .product-assurance-line span + span { border-color:#d6dfca; }
+.vehicle-experience .product-concierge { background:var(--paper); border-color:#d6dfca; box-shadow:0 8px 26px #163d2a08; }
+.vehicle-experience .product-concierge h2 { color:var(--ink); }
+.vehicle-experience .product-concierge h2 em { color:var(--green); }
+.vehicle-experience aside.product-concierge > span.product-eyebrow { color:var(--product-accent); }
+.vehicle-experience .product-concierge > p,.vehicle-experience .product-concierge-location p { color:var(--muted); }
+.vehicle-experience .product-concierge-links > a { color:var(--forest); border-color:#d6dfca; }
+.vehicle-experience .product-concierge-links > a:hover,.vehicle-experience .product-concierge-location > a { color:var(--product-accent); }
+.vehicle-experience .product-concierge-location strong { color:var(--forest); }
+.vehicle-experience .product-concierge-location { border-color:#d6dfca; }
+.vehicle-experience .finance-calculator,.vehicle-experience .vehicle-enquiry-form { box-shadow:0 10px 30px #163d2a08; }
+.vehicle-experience .option-buttons button { color:var(--product-muted); background:#fdfdf7; border-color:var(--product-line); }
+.vehicle-experience .option-buttons button.active { color:#fff; background:var(--green); border-color:var(--green); }
+.vehicle-experience .slider-field output { background:#fdfdf7; border-color:var(--product-line); color:var(--product-ink); }
+.vehicle-experience input[type=range] { accent-color:var(--product-accent); background:#d7e3ce; }
+.vehicle-experience input[type=range]::-webkit-slider-thumb { background:var(--product-accent); border-color:#fff; box-shadow:0 0 0 1px #c6460050; }
+.vehicle-experience input[type=range]::-moz-range-thumb { background:var(--product-accent); border-color:var(--product-accent); }
+.vehicle-experience .vehicle-enquiry-form input:not([type=checkbox]),.vehicle-experience .vehicle-enquiry-form select,.vehicle-experience .vehicle-enquiry-form textarea { background:#fff; border-color:#d6dfca; color:var(--product-ink); }
+.vehicle-experience .vehicle-enquiry-form input[readonly] { background:#f0f4e8; }
+.vehicle-experience .vehicle-enquiry-form input[type=checkbox] { accent-color:var(--product-accent); }
+.vehicle-experience .inner-text-link { color:var(--product-accent); border-color:#e5b297; }
+.vehicle-experience :is(a,button,input,select,textarea):focus-visible { outline-color:var(--product-accent); }
+.vehicle-experience .dealer-card-badge { color:#fff; background:var(--forest); }
+.vehicle-experience .dealer-card-badge.is-hybrid { color:#974014; background:#fff2e7; }
+.vehicle-experience .dealer-card-photo-link { background:#fff; color:var(--product-accent); }

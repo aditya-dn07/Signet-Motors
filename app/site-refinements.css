@@ -1,0 +1,356 @@
+/* Reference header with stock navigation, contact details and a viewing CTA. */
+.compact-header { border-bottom:1px solid #e0e5da; background:#fffdf9; }
+.compact-header .compact-header-inner { max-width:1600px; width:calc(100% - 120px); min-height:118px; display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:20px; }
+.compact-header .dealer-logo img { width:210px; }
+.compact-header .dealer-desktop-nav { margin:0; justify-self:center; gap:24px; flex-shrink:0; }
+.compact-header .dealer-desktop-nav > a,.compact-header .dealer-model-menu > summary { min-height:118px; font-size:15px; font-weight:600; white-space:nowrap; }
+.compact-header .dealer-desktop-nav > a[aria-current]::after,.compact-header .dealer-model-menu[open] > summary::after,.compact-header .dealer-model-menu > summary[aria-current]::after { content:none; display:none; }
+.compact-header a,.compact-header summary { text-decoration:none; }
+.compact-header summary .compact-dropdown-arrow { width:14px; height:14px; stroke-width:2; transition:transform .2s ease; }
+.compact-header details[open] > summary .compact-dropdown-arrow { transform:rotate(180deg); }
+.compact-brand { display:flex; align-items:center; justify-self:start; gap:26px; flex-shrink:0; }
+.compact-header-actions { display:flex; align-items:center; justify-self:end; gap:16px; flex-shrink:0; }
+.compact-phone { display:flex; align-items:center; gap:10px; min-height:44px; padding:8px 14px; border:1px solid #b9c8ad; border-radius:999px; font-size:16px; font-weight:650; white-space:nowrap; }
+.compact-phone svg { width:21px; height:21px; }
+.compact-header .compact-booking-link { min-height:44px; padding:10px 22px; border:1px solid #db6b29; border-radius:999px; background:linear-gradient(100deg,#c64600,#cc4900); color:#fff; box-shadow:inset 0 0 0 1px #ffffff38; font-size:15px; font-weight:600; white-space:nowrap; }
+.compact-header .compact-booking-link:hover { background:#b94100; }
+.compact-extras-dropdown { position:absolute; top:100%; left:-20px; width:220px; display:flex; flex-direction:column; gap:2px; padding:15px 20px; border:1px solid #e4e8df; border-radius:0 0 8px 8px; background:#fffdf9; box-shadow:0 15px 35px #20322320; }
+.compact-extras-dropdown a { padding-block:10px; font-size:14px; }
+
+.compact-header .dealer-model-dropdown { width:660px; left:-110px; top:100%; padding:23px; gap:20px 28px; grid-template-columns:1fr 1fr 1.15fr; max-height:calc(100dvh - 135px); overflow-y:auto; overscroll-behavior:contain; border-top:1px solid #e4e8df; }
+.compact-header .dealer-model-dropdown > .compact-all-vehicles { grid-column:1/-1; display:flex; align-items:center; justify-content:space-between; border-top:0; border-bottom:1px solid #e2e7db; padding:0 0 16px; color:#385f37; font-size:14px; }
+.compact-header .dealer-model-dropdown > .compact-all-vehicles svg { width:17px; height:17px; }
+.compact-header .dealer-model-dropdown a[aria-current] { color:#b44a0d; }
+.compact-header .compact-other-makes { padding-left:22px; border-left:1px solid #e4e9dc; }
+.compact-header .compact-other-makes > a { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.compact-header .compact-other-makes small { display:block; color:#7b8b70; font-size:10px; line-height:1.5; margin-top:3px; }
+.compact-header .compact-other-makes > a > svg { width:13px; height:13px; color:#759360; }
+.compact-header a.compact-more-stock { display:flex; align-items:center; justify-content:space-between; gap:8px; padding-top:13px; margin-top:8px; border-top:1px solid #e6ebdf; color:#557943; font-size:11px; }
+.compact-header a.compact-more-stock > svg { width:13px; height:13px; }
+/* Product pages: photography, restrained typography and real variant information. */
+.vehicle-experience { background:#fffdf9; color:#243b2c; }
+.vehicle-experience .container { width:calc(100% - 100px); max-width:1280px; }
+.vehicle-experience h1,.vehicle-experience h2 { font-family:var(--display); font-weight:400; letter-spacing:-1.2px; }
+.vehicle-experience h3,.vehicle-experience h4 { font-family:var(--body); letter-spacing:-.3px; }
+.product-eyebrow { display:block; font:650 10px/1.6 var(--body); letter-spacing:1.8px; color:#62805a; margin-bottom:14px; }
+.product-showcase { background:#f3f2eb; padding-bottom:45px; border-bottom:1px solid #e1e5d8; }
+.product-breadcrumbs { display:flex; align-items:center; gap:12px; padding-block:25px 12px; color:#7b8970; font-size:11px; }
+.product-breadcrumbs a { display:flex; align-items:center; gap:7px; color:#476c40; }
+.product-breadcrumbs svg { width:14px; height:14px; }
+.product-breadcrumbs > span:last-child { color:#4a6341; }
+.product-showcase-grid { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr); gap:52px; align-items:center; }
+.product-showcase-media,.product-showcase-copy { min-width:0; }
+.product-showcase-media .dealer-gallery-toolbar { min-height:46px; color:#75866a; font-size:10px; }
+.product-showcase-media .dealer-gallery-main { aspect-ratio:1.28; border-radius:14px; border:7px solid #fffdf8; box-shadow:0 14px 35px #21351d0c; }
+.product-showcase-media .dealer-gallery-main > img { object-fit:cover; object-position:center 66%; }
+.product-showcase-media .dealer-gallery-tag { background:#fffef4f0; color:#415e39; border:1px solid #e4e8da; border-radius:3px; font-size:8px; letter-spacing:1.2px; top:15px; left:15px; }
+.product-showcase-media .dealer-gallery-bottom { border:0; padding-bottom:0; margin-top:15px; }
+.product-showcase-media .dealer-gallery-bottom > button img { border:1px solid #5c7f4b; width:80px; height:58px; border-radius:5px; }
+.product-showcase-media .dealer-gallery-bottom > button { font-size:10px; color:#5f7654; }
+.product-showcase-media .dealer-gallery-bottom > a { font-size:10px; color:#6f8360; }
+.product-model-photo-note { font-size:9px; color:#7b896e; margin-top:14px; line-height:1.6; }
+.product-showcase-copy { padding-top:30px; }
+.product-showcase-copy .product-eyebrow { margin-bottom:16px; color:#667a59; font-size:9px; }
+.product-category { color:#637a55; font-size:13px; margin-bottom:7px; }
+.product-showcase-copy h1 { font-size:clamp(48px,5vw,72px); line-height:1.02; margin-bottom:19px; }
+.product-lead { font-size:15px; line-height:1.7; color:#69775f; max-width:420px; }
+.product-price { padding:23px 0 22px; margin-top:23px; border-block:1px solid #d9e0cf; }
+.product-price > span { display:block; font-size:10px; color:#718467; letter-spacing:.3px; }
+.product-price > strong { display:flex; align-items:baseline; gap:10px; font:600 41px/1.1 var(--body); letter-spacing:-1.6px; margin-top:7px; color:#294b31; }
+.product-price small { font-size:10px; font-weight:400; color:#7a8c6d; letter-spacing:.5px; }
+.product-price > p { font-size:9px; color:#78866c; margin-top:8px; }
+.product-range-facts { display:grid; grid-template-columns:1fr 1fr; gap:18px 20px; margin:23px 0; }
+.product-range-facts dt { color:#7c8a6f; font-size:9px; }
+.product-range-facts dd { margin:4px 0 0; font-size:13px; color:#425d37; font-weight:550; }
+.button.product-primary { min-height:48px; background:#2d5439; color:#fff; border-radius:5px; font-size:13px; border:1px solid #2d5439; box-shadow:none; }
+.button.product-primary:hover { background:#203f2a; border-color:#203f2a; }
+.button.product-secondary { min-height:47px; background:transparent; border:1px solid #b7c5ac; color:#416136; border-radius:5px; font-size:13px; box-shadow:none; }
+.button.product-secondary:hover { background:#e9efdf; }
+.product-showcase-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:10px; }
+.product-showcase-actions > .button { min-width:0; min-height:48px; justify-content:center; gap:8px; padding:12px 14px; }
+.product-contact-inline { display:flex; justify-content:center; align-items:center; gap:25px; margin-top:18px; }
+.product-contact-inline > a { display:flex; align-items:center; gap:7px; color:#5d7850; font-size:11px; }
+.product-contact-inline svg { width:14px; height:14px; }
+.product-summary-note { font-size:10px; line-height:1.6; color:#7e8d71; text-align:center; margin:14px auto 0; max-width:330px; }
+.product-anchor-nav { background:#fffdf8; border-bottom:1px solid #e3e7da; }
+.product-anchor-nav > .container { display:flex; align-items:center; gap:38px; min-height:67px; }
+.product-anchor-nav a { display:flex; gap:10px; align-items:center; font-size:12px; font-weight:550; color:#657d56; padding-block:24px; }
+.product-anchor-nav a:hover { color:#a54712; }
+.product-anchor-nav a:last-child { margin-left:auto; color:#344f2e; }
+.product-anchor-nav svg { width:15px; height:15px; }
+.product-content { padding-block:62px; }
+.product-content-grid { display:grid; grid-template-columns:minmax(0,1fr) 280px; gap:65px; align-items:start; }
+.product-content-main { min-width:0; }
+.product-section-heading { display:flex; align-items:end; justify-content:space-between; gap:24px; margin-bottom:18px; }
+.product-section-heading h2,.product-included h2 { font-size:42px; line-height:1.12; }
+.product-section-heading .product-eyebrow { margin-bottom:11px; font-size:9px; }
+.product-section-heading > a { display:flex; align-items:center; gap:15px; font-size:12px; color:#587a46; }
+.product-section-heading > a svg { width:17px; height:17px; }
+.product-checked { font-size:9px; color:#819074; white-space:nowrap; padding-bottom:5px; }
+.product-section-intro { color:#748568; font-size:14px; line-height:1.7; max-width:620px; }
+.product-example-heading { display:flex; justify-content:space-between; align-items:center; padding-block:0 14px; border-bottom:1px solid #dce5d2; }
+.product-example-heading h3 { font-size:15px; font-weight:600; }
+.product-example-heading > span { font-size:10px; color:#7b8f6c; }
+.product-stock-row { display:grid; grid-template-columns:57px minmax(0,1fr) auto 16px; gap:20px; align-items:center; border-bottom:1px solid #e1e7d8; padding-block:23px; transition:background .2s; }
+.product-stock-row:hover { background:#f6f8f0; }
+.product-stock-year > span { font-size:23px; color:#5d7f4c; font-weight:500; letter-spacing:-.6px; }
+.product-stock-year > small { display:block; font-size:9px; color:#8b997d; margin-top:2px; }
+.product-stock-row h4 { display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-size:15px; font-weight:600; line-height:1.35; }
+.product-stock-row h4 > span { font-size:8px; font-weight:500; padding:3px 6px; border:1px solid #d8d9bb; border-radius:3px; color:#817b46; white-space:nowrap; }
+.product-stock-row-details > p { font-size:11px; color:#788c69; line-height:1.6; margin-top:7px; }
+.product-stock-row-details > p > span { margin-inline:5px; color:#a0ae92; }
+.product-stock-row-details > ul { display:flex; flex-wrap:wrap; gap:5px 10px; list-style:none; margin:9px 0 0; padding:0; }
+.product-stock-row-details li { font-size:9px; color:#829674; }
+.product-stock-row-details li + li:before { content:""; display:inline-block; width:2px; height:2px; background:#91a27f; border-radius:50%; vertical-align:middle; margin-right:10px; }
+.product-stock-row-price { text-align:right; }
+.product-stock-row-price strong { display:block; font-size:22px; color:#3e643c; font-weight:600; letter-spacing:-.5px; }
+.product-stock-row-price > span { display:block; font-size:8px; color:#829476; margin-top:4px; }
+.product-stock-row > svg { width:16px; height:16px; color:#799866; }
+.product-stock-footer { margin-top:20px; }
+.product-stock-footer p { font-size:10px; line-height:1.7; color:#869579; max-width:600px; }
+.product-stock-footer > a { display:inline-flex; align-items:center; gap:13px; font-size:12px; font-weight:600; color:#537d42; margin-top:15px; }
+.product-stock-footer > a svg { width:15px; height:15px; }
+.product-details-section { margin-top:53px; padding-top:40px; border-top:1px solid #e2e8d8; }
+.product-details-section .dealer-facts { margin-top:23px; }
+.product-details-section .dealer-facts [role=tabpanel] { background:#fffefb; border-radius:0 0 6px 6px; }
+.product-details-section .dealer-facts dl svg { width:18px; height:18px; color:#829774; }
+.product-description-copy { padding-top:25px; }
+.product-description-copy h3 { font-size:21px; font-weight:600; }
+.product-description-copy p { font-size:14px; line-height:1.8; color:#75876a; margin-top:14px; }
+.product-included { margin-top:35px; background:#eef2e6; border:1px solid #e0e7d4; border-radius:8px; padding:30px; }
+.product-included h2 { font-size:35px; }
+.product-included > p { font-size:13px; line-height:1.7; color:#76896a; margin-top:13px; }
+.product-included .dealer-preparation { margin-block:23px; gap:17px; }
+.product-included .dealer-preparation li { font-size:12px; }
+.product-included > a { display:inline-flex; align-items:center; gap:12px; font-size:12px; font-weight:600; color:#527c40; }
+.product-included > a svg { width:15px; height:15px; }
+.product-concierge { border:1px solid #dce4d0; padding:28px; border-radius:8px; background:#f7f8f1; position:sticky; top:25px; }
+.product-concierge .product-eyebrow { font-size:8px; letter-spacing:1.3px; }
+.product-concierge h2 { font-size:37px; line-height:1.12; margin-top:17px; }
+.product-concierge h2 em { color:#61804e; }
+.product-concierge > p { font-size:13px; color:#798c6c; line-height:1.8; margin-top:19px; }
+.product-concierge > .button { width:100%; font-size:11px; padding:12px; margin-top:23px; gap:10px; }
+.product-concierge-links { display:flex; flex-direction:column; margin-top:20px; }
+.product-concierge-links > a { display:flex; align-items:center; justify-content:space-between; gap:10px; padding-block:14px; border-bottom:1px solid #dfe6d4; font-size:11px; color:#647e53; }
+.product-concierge-links svg { width:14px; height:14px; }
+.product-concierge-location { margin-top:25px; }
+.product-concierge-location strong { font-size:12px; font-weight:600; color:#557446; }
+.product-concierge-location p { font-size:12px; line-height:1.8; color:#829273; margin-top:8px; }
+.product-concierge-location > a { display:inline-flex; align-items:center; gap:9px; font-size:11px; color:#658653; margin-top:13px; }
+.product-concierge-location svg { width:14px; height:14px; }
+.product-assurance-line { background:#eef2e6; padding-block:24px; border-block:1px solid #dfe6d2; }
+.product-assurance-line > .container { display:flex; justify-content:space-between; gap:20px; }
+.product-assurance-line span { font-size:11px; color:#6a8558; }
+.product-assurance-line span + span { border-left:1px solid #cfdbbf; padding-left:35px; }
+.vehicle-experience .vehicle-finance-section { background:#f7f8f1; padding-block:58px; border-bottom:1px solid #e0e7d4; }
+.vehicle-experience .vehicle-finance-section > .container,.vehicle-experience .vehicle-enquiry-section > .container { grid-template-columns:.85fr 1.15fr; gap:75px; }
+.vehicle-experience .vehicle-finance-intro h2,.vehicle-experience .vehicle-enquiry-intro h2 { font-size:46px; line-height:1.12; }
+.vehicle-experience .vehicle-finance-intro h2 em,.vehicle-experience .vehicle-enquiry-intro h2 em { color:#557b46; font-weight:400; }
+.vehicle-experience .vehicle-finance-intro > p:not(.eyebrow),.vehicle-experience .vehicle-enquiry-intro > p:not(.eyebrow) { color:#788b6b; font-size:14px; line-height:1.8; }
+.vehicle-experience .vehicle-finance-identity { border-color:#d6e1c9; }
+.vehicle-experience .vehicle-finance-identity > img { border-radius:6px; }
+.vehicle-experience .vehicle-finance-identity h3 { font-size:24px; font-weight:600; }
+.vehicle-experience .finance-calculator { border:1px solid #dce4d0; border-radius:9px; box-shadow:0 8px 24px #2c442308; padding:28px; background:#fffefb; }
+.vehicle-experience .repayment-row output { font-family:var(--body); font-size:42px; letter-spacing:-1.3px; }
+.vehicle-experience .calculator-options { grid-template-columns:1fr; }
+.vehicle-experience .calculator-cta .button,.vehicle-experience .vehicle-enquiry-form > .button { background:#2d5439; border-radius:5px; font-size:12px; }
+.vehicle-experience .calculator-disclaimer { color:#7a8b6e; font-size:10px; line-height:1.6; }
+.vehicle-experience .vehicle-enquiry-section { padding-block:65px; background:#fffdf9; }
+.vehicle-experience .vehicle-enquiry-form { border:1px solid #dce5d0; border-radius:9px; background:#f7f9f1; padding:28px; }
+.vehicle-experience .vehicle-enquiry-form input:not([type=checkbox]),.vehicle-experience .vehicle-enquiry-form select,.vehicle-experience .vehicle-enquiry-form textarea { background:#fffefb; border-color:#d3e0c5; border-radius:5px; }
+.vehicle-experience .vehicle-form-heading h3 { font-size:27px; font-weight:600; }
+.product-related { background:#f2f5eb; padding-block:58px; border-top:1px solid #dfe7d3; }
+.product-related .product-section-heading { margin-bottom:30px; }
+.dealer-card-stock-price { display:grid; grid-template-columns:1fr auto; gap:5px 12px; margin:17px 0 14px; align-items:baseline; }
+.dealer-card-stock-price > strong { color:#3f6939; font-size:20px; font-weight:600; letter-spacing:-.4px; }
+.dealer-card-stock-price > span { font-size:10px; color:#6c865c; }
+.dealer-card-stock-price > small { grid-column:1/-1; font-size:9px; color:#7d8f6f; }
+.catalogue-stock-context { display:grid; grid-template-columns:1fr 1fr; gap:22px 40px; margin-top:35px; padding:24px 27px; border:1px solid #dce5d2; border-radius:6px; background:#f6f8f0; }
+.catalogue-stock-context > div { display:flex; align-items:center; gap:13px; }
+.catalogue-stock-context strong { font-size:31px; font-weight:550; color:#507443; letter-spacing:-1px; }
+.catalogue-stock-context span { font-size:12px; color:#6f8561; max-width:190px; }
+.catalogue-stock-context > p { grid-column:1/-1; border-top:1px solid #e1e8d8; padding-top:16px; font-size:10px; color:#7e9071; line-height:1.8; }
+.catalogue-stock-context a { display:inline-flex; gap:7px; align-items:center; color:#527b3d; margin-left:5px; }
+.catalogue-stock-context svg { width:13px; height:13px; }
+.vehicle-experience .dealer-facts [role=tabpanel] > p a { display:inline-flex; align-items:center; gap:5px; }
+.vehicle-experience .dealer-facts [role=tabpanel] > p a svg { width:12px; height:12px; }
+@media(max-width:1200px) {
+  .product-showcase-grid { gap:33px; grid-template-columns:minmax(0,1.3fr) minmax(310px,1fr); }
+  .product-content-grid { gap:35px; grid-template-columns:minmax(0,1fr) 255px; }
+  .product-concierge { padding:23px; }
+  .product-stock-row { gap:14px; grid-template-columns:52px minmax(0,1fr) auto 14px; }
+  .product-stock-row h4 { font-size:13px; }
+  .product-stock-row-price strong { font-size:20px; }
+  .vehicle-experience .vehicle-finance-section > .container,.vehicle-experience .vehicle-enquiry-section > .container { gap:40px; }
+}
+@media(max-width:1250px) {
+  .compact-header .compact-header-inner { min-height:88px; width:calc(100% - 60px); display:flex; justify-content:space-between; gap:24px; }
+  .compact-header .dealer-desktop-nav { display:none; }
+  .compact-header-actions { margin-left:auto; }
+  .compact-header .dealer-logo img { width:180px; }
+  .compact-header .dealer-menu-toggle { display:grid; place-items:center; padding:8px; width:38px; height:38px; border:1px solid #dce4d0; background:#f5f7ee; border-radius:4px; }
+  .compact-header .dealer-menu-toggle svg { width:20px; height:20px; }
+  .compact-header .dealer-mobile-nav.is-open { display:flex; flex-direction:column; position:absolute; top:100%; left:0; right:0; max-height:calc(100dvh - 88px); overflow:auto; background:#fffdf9; padding:14px 30px 22px; box-shadow:0 15px 30px #263c2218; border-bottom:1px solid #dce4d0; }
+  .compact-header .dealer-mobile-nav > a,.compact-header .dealer-mobile-nav > details > summary { display:flex; align-items:center; justify-content:space-between; gap:15px; padding:12px 8px; border-bottom:1px solid #e6ecde; font-size:14px; cursor:pointer; }
+  .compact-header .dealer-mobile-nav summary { list-style:none; }
+  .compact-header .dealer-mobile-nav summary::-webkit-details-marker { display:none; }
+  .compact-header .dealer-mobile-nav summary svg { width:15px; height:15px; }
+  .compact-header .dealer-mobile-models { display:grid; grid-template-columns:1fr 1fr; gap:20px; padding:18px 8px; }
+  .compact-header .compact-all-vehicles { grid-column:1/-1; display:flex; align-items:center; justify-content:space-between; font-size:13px; color:#48733b; border-bottom:1px solid #dce6d2; padding-bottom:12px; }
+  .compact-header .compact-all-vehicles svg { width:16px; height:16px; }
+  .compact-header .dealer-mobile-models > div a { font-size:12px; padding-block:7px; }
+  .compact-header .dealer-mobile-models > .compact-other-makes { grid-column:1/-1; padding:20px 0 0; border-left:0; border-top:1px solid #dce6d2; }
+  .compact-header .dealer-mobile-models > .compact-other-makes > a { padding-block:10px; }
+  .compact-header .compact-mobile-extras .compact-extras-dropdown { position:static; width:auto; padding:5px 22px 12px; border:0; border-radius:0; box-shadow:none; }
+  .compact-header .dealer-mobile-nav > .compact-mobile-phone { justify-content:flex-start; gap:10px; }
+  .compact-header .compact-mobile-booking { margin-top:16px; justify-content:center; }
+}
+@media(max-width:1000px) {
+  .vehicle-experience .container { width:calc(100% - 60px); }
+  .product-showcase-grid { grid-template-columns:1fr 1fr; gap:25px; }
+  .product-showcase-copy h1 { font-size:49px; }
+  .product-lead { font-size:13px; }
+  .product-price > strong { font-size:36px; }
+  .product-showcase-media .dealer-gallery-main { aspect-ratio:.85; }
+  .product-showcase-media .dealer-gallery-bottom > button > span { display:none; }
+  .product-content-grid { grid-template-columns:1fr; gap:35px; }
+  .product-concierge { position:static; max-width:none; }
+  .product-concierge h2 br { display:none; }
+  .product-concierge > p { max-width:650px; }
+  .product-concierge > .button { max-width:240px; }
+  .product-concierge-location { padding-top:20px; border-top:1px solid #dae5cd; }
+  .product-concierge-links { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .product-checked { white-space:normal; text-align:right; max-width:160px; }
+  .vehicle-experience .vehicle-finance-section > .container,.vehicle-experience .vehicle-enquiry-section > .container { grid-template-columns:1fr; gap:30px; }
+  .vehicle-experience .vehicle-finance-intro { display:block; }
+  .vehicle-experience .vehicle-finance-identity { max-width:500px; }
+  .vehicle-experience .calculator-options { grid-template-columns:1fr 1fr; }
+  .product-assurance-line span + span { padding-left:20px; }
+}
+@media(max-width:760px) {
+  .compact-header .compact-header-inner { min-height:80px; width:calc(100% - 40px); gap:16px; }
+  .compact-header .dealer-logo img { width:140px; }
+  .compact-brand { gap:18px; }
+  .compact-header-actions .compact-phone { display:none; }
+  .compact-header .compact-booking-link { min-height:42px; padding:10px 17px; font-size:13px; }
+  .compact-header .dealer-mobile-nav.is-open { max-height:calc(100dvh - 80px); }
+  .vehicle-experience .container { width:calc(100% - 40px); }
+  .product-breadcrumbs { padding-block:20px 5px; gap:9px; font-size:10px; }
+  .product-showcase { padding-bottom:32px; }
+  .product-showcase-grid { grid-template-columns:1fr; gap:23px; }
+  .product-showcase-media .dealer-gallery-main { aspect-ratio:1.32; border-width:5px; border-radius:10px; }
+  .product-showcase-media .dealer-gallery-toolbar { min-height:40px; }
+  .product-showcase-media .dealer-gallery-bottom > button > span { display:block; }
+  .product-model-photo-note { font-size:8px; margin-top:12px; }
+  .product-showcase-copy { padding-top:0; }
+  .product-showcase-copy h1 { font-size:53px; margin-bottom:17px; }
+  .product-showcase-copy .product-eyebrow { margin-bottom:12px; font-size:8px; }
+  .product-category { font-size:12px; }
+  .product-lead { font-size:14px; max-width:100%; }
+  .product-price { margin-top:23px; padding-block:22px; }
+  .product-price > strong { font-size:40px; }
+  .product-range-facts { margin-block:23px; gap:20px; }
+  .product-range-facts dt { font-size:10px; }
+  .product-range-facts dd { font-size:13px; }
+  .product-anchor-nav > .container { gap:25px; min-height:54px; overflow-x:auto; }
+  .product-anchor-nav a { font-size:11px; padding-block:19px; white-space:nowrap; }
+  .product-anchor-nav a:last-child { display:none; }
+  .product-content { padding-block:38px; }
+  .product-section-heading h2 { font-size:35px; }
+  .product-section-heading .product-eyebrow { font-size:8px; }
+  .product-section-heading { flex-wrap:wrap; gap:10px; align-items:start; }
+  .product-checked { max-width:none; text-align:left; font-size:9px; }
+  .product-section-intro { font-size:13px; }
+  .product-stock-row { grid-template-columns:48px minmax(0,1fr) 16px; gap:12px; padding-block:22px; }
+  .product-stock-row h4 { font-size:14px; }
+  .product-stock-row-details > p { font-size:10px; }
+  .product-stock-row-details li { font-size:9px; }
+  .product-stock-row-price { grid-column:2; grid-row:2; text-align:left; }
+  .product-stock-row-price strong { font-size:23px; }
+  .product-stock-row-price > span { font-size:9px; }
+  .product-stock-row > svg { grid-column:3; grid-row:1; }
+  .product-details-section { margin-top:37px; padding-top:32px; }
+  .product-details-section .dealer-facts [role=tabpanel] { padding:20px; }
+  .product-details-section .dealer-facts dl { grid-template-columns:1fr 1fr; gap:22px 15px; }
+  .product-details-section .dealer-facts dd { font-size:12px; }
+  .product-description-copy h3 { font-size:20px; }
+  .product-description-copy p { font-size:13px; }
+  .product-included { margin-top:28px; padding:23px; }
+  .product-included h2 { font-size:32px; }
+  .product-included > p { font-size:12px; }
+  .product-included .dealer-preparation { gap:15px 10px; }
+  .product-included .dealer-preparation li { font-size:11px; }
+  .product-concierge { padding:24px; }
+  .product-concierge h2 { font-size:35px; }
+  .product-concierge h2 br { display:block; }
+  .product-concierge-links { display:flex; gap:0; }
+  .product-assurance-line > .container { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .product-assurance-line span { font-size:10px; }
+  .product-assurance-line span + span { border:0; padding:0; }
+  .vehicle-experience .vehicle-finance-section,.vehicle-experience .vehicle-enquiry-section { padding-block:40px; }
+  .vehicle-experience .vehicle-finance-intro h2,.vehicle-experience .vehicle-enquiry-intro h2 { font-size:37px; }
+  .vehicle-experience .finance-calculator,.vehicle-experience .vehicle-enquiry-form { padding:22px; border-radius:7px; }
+  .vehicle-experience .calculator-options { grid-template-columns:1fr; }
+  .vehicle-experience .vehicle-finance-intro > p:not(.eyebrow),.vehicle-experience .vehicle-enquiry-intro > p:not(.eyebrow) { font-size:13px; }
+  .product-related { padding-block:40px; }
+  .product-related .product-section-heading { gap:18px; }
+}
+@media(max-width:560px) {
+  .compact-header .dealer-menu-toggle { margin-left:auto; }
+  .catalogue-stock-context { grid-template-columns:1fr; padding:22px; gap:18px; }
+  .catalogue-stock-context > p { grid-column:1; }
+}
+@media(max-width:360px) {
+  .vehicle-experience .container { width:calc(100% - 32px); }
+  .product-showcase-copy h1 { font-size:47px; }
+  .product-showcase-media .dealer-gallery-bottom > button > span { display:none; }
+  .product-contact-inline { gap:18px; }
+  .product-contact-inline > a { font-size:10px; }
+  .product-stock-row { grid-template-columns:43px minmax(0,1fr) 14px; gap:10px; }
+  .product-stock-row-year > span { font-size:21px; }
+  .product-stock-row h4 { font-size:13px; }
+  .product-details-section .dealer-fact-tabs { gap:17px; }
+  .product-details-section .dealer-fact-tabs > button { font-size:11px; }
+  .product-details-section .dealer-facts [role=tabpanel] { padding:16px; }
+  .product-details-section .dealer-facts dl { gap:20px 12px; }
+  .product-details-section .dealer-facts dl > div { gap:7px; }
+  .product-details-section .dealer-facts dd { font-size:11px; }
+  .product-included .dealer-preparation { grid-template-columns:1fr; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .product-stock-row { transition:none; }
+}
+@media print {
+  .compact-header,.product-anchor-nav,.product-contact-inline,.product-concierge,.product-showcase-actions,.vehicle-experience .vehicle-finance-section,.vehicle-experience .vehicle-enquiry-section,.product-related { display:none!important; }
+  .vehicle-experience .container { width:100%; }
+  .product-showcase-grid,.product-content-grid { display:block; }
+  .product-showcase-media .dealer-gallery-main { max-height:300px; aspect-ratio:2; }
+  .product-stock-row,.product-included { break-inside:avoid; }
+}
+
+@media(min-width:1251px) and (max-width:1450px) {
+  .compact-header .compact-header-inner { width:calc(100% - 80px); gap:18px; }
+  .compact-brand { gap:18px; }
+  .compact-header .dealer-logo img { width:175px; }
+  .compact-header .dealer-desktop-nav { gap:16px; }
+  .compact-header .dealer-desktop-nav > a,.compact-header .dealer-model-menu > summary { font-size:13.5px; }
+  .compact-header-actions { gap:12px; }
+  .compact-phone { gap:8px; padding-inline:11px; font-size:13px; }
+  .compact-phone svg { width:19px; height:19px; }
+  .compact-header .compact-booking-link { padding-inline:17px; font-size:13px; }
+}
+@media(max-width:480px) {
+  .compact-header .dealer-logo img { width:145px; }
+  .compact-header-actions { display:none; }
+  .compact-header .dealer-menu-toggle { margin-left:auto; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .compact-header summary .compact-dropdown-arrow { transition:none; }
+}
+
+@media(max-width:360px) {
+  .product-showcase-actions { gap:10px; }
+  .product-showcase-actions > .button { font-size:11px; padding:10px 8px; gap:6px; }
+  .product-showcase-actions > .button svg { width:14px; height:14px; }
+}
